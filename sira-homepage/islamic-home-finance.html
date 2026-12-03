@@ -455,33 +455,6 @@ section[id] { scroll-margin-top: 140px; }
 @media (max-width: 960px) { .stage-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .stage-grid { grid-template-columns: 1fr; } .stage { grid-template-columns: 112px 1fr; grid-template-rows: none; } .stage .ph { aspect-ratio: auto; min-height: 100%; } .stage .ph .ph-tag { display: none; } .stage .ph .ph-icon { transform: translate(-50%, -50%); width: 34px; height: 34px; } .stage-body { padding: 16px; } .stage h3 { font-size: 19px; } .stage p { font-size: 13.5px; } }
 
-/* Explainer */
-.explain { background: #efeadf; }
-.explain-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; align-items: start; }
-.explain-copy { display: grid; gap: 18px; position: sticky; top: 150px; }
-.explain-copy h2 { font-size: clamp(32px, 4.2vw, 50px); max-width: 14ch; }
-.explain-copy p { color: var(--muted); font-size: 17px; max-width: 48ch; }
-.explain-copy .riba { background: var(--card); border-left: 3px solid var(--ecru); border-radius: 0 var(--r-md) var(--r-md) 0; padding: 14px 16px; font-size: 15px; color: var(--cyprus); }
-.explain-copy .cta-row { justify-content: flex-start; margin-top: 4px; }
-.structs { display: grid; gap: 14px; }
-.struct { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 24px; display: grid; gap: 14px; }
-.struct-head { display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; }
-.struct h3 { font-size: 24px; }
-.struct .ar { font-family: var(--f-arabic); font-size: 20px; color: var(--ecru); }
-.struct .aka { font-size: 13px; color: var(--muted); }
-.struct p { color: var(--muted); font-size: 14.5px; }
-.flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; counter-reset: f; }
-.flow div { position: relative; background: #f4f8f7; border-radius: var(--r-sm); padding: 12px; font-size: 13px; color: var(--cyprus); line-height: 1.4; }
-.flow div::before { counter-increment: f; content: counter(f); display: block; font-weight: 700; color: var(--elm); font-size: 12px; margin-bottom: 4px; }
-.share { display: grid; gap: 6px; }
-.share-bar { display: flex; height: 26px; border-radius: 8px; overflow: hidden; font-size: 11.5px; font-weight: 600; }
-.share-bar span { display: grid; place-items: center; white-space: nowrap; transition: flex-basis .4s; overflow: hidden; }
-.share-bar .you { background: var(--elm); color: var(--alabaster); }
-.share-bar .them { background: var(--ecru); color: var(--cyprus); }
-.share small { font-size: 12px; color: var(--muted); }
-@media (max-width: 900px) { .explain-grid { grid-template-columns: 1fr; gap: 32px; } .explain-copy { position: static; } }
-@media (max-width: 520px) { .flow { grid-template-columns: 1fr; } }
-
 /* Compare table */
 .cmp { max-width: 980px; margin: 0 auto; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
 .cmp-row { display: grid; grid-template-columns: 1fr 1.3fr 1.3fr; border-top: 1px solid var(--line); }
@@ -596,6 +569,19 @@ input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 
 input[type=range] { width: 100%; min-width: 0; }
 @media (max-width: 600px) { .hero-visual .ph-icon { display: none; } }
 
+/* Answer box (AEO) */
+.answer { display: grid; grid-template-columns: 0.85fr 1.15fr; background: var(--card); border: 1px solid var(--line); border-radius: 28px; overflow: hidden; max-width: 1040px; margin: 0 auto; }
+.answer-photo { min-height: 340px; }
+.answer-photo .ph-icon { transform: translate(-50%, -50%); }
+.answer-body { padding: 44px; display: grid; gap: 16px; align-content: center; border-left: 4px solid var(--ecru); }
+.answer-label { display: inline-flex; align-items: center; gap: 8px; justify-self: start; font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--elm); background: #e8f1ef; border-radius: 999px; padding: 6px 12px; }
+.answer-label svg { width: 15px; height: 15px; }
+.answer h2 { font-size: clamp(30px, 3.6vw, 44px); }
+.answer-lead { font-size: 19px; line-height: 1.5; color: var(--cyprus); font-weight: 500; }
+.answer-body p:not(.answer-lead) { color: var(--muted); font-size: 16.5px; }
+.answer .text-link { justify-self: start; margin-top: 4px; }
+@media (max-width: 860px) { .answer { grid-template-columns: 1fr; } .answer-photo { min-height: 200px; } .answer-body { border-left: 0; border-top: 4px solid var(--ecru); padding: 28px 22px; } }
+
 /* FAQ split */
 .faq-split { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: start; }
 .faq-side { display: grid; gap: 16px; position: sticky; top: 150px; }
@@ -697,7 +683,7 @@ input[type=range] { width: 100%; min-width: 0; }
 <nav class="jump" aria-label="On this page">
   <div class="wrap">
     <a href="#stages">Your situation</a>
-    <a href="#how-it-works-islamic">How it works</a>
+    <a href="#how-it-works-islamic">What is it?</a>
     <a href="#compare">vs conventional</a>
     <a href="#estimate">Repayment estimator</a>
     <a href="#why">Why Sira</a>
@@ -727,34 +713,18 @@ input[type=range] { width: 100%; min-width: 0; }
   </div>
 </section>
 
-<!-- EXPLAINER: replaces the single text card on a photo with the three real structures, each shown as simple steps -->
-<section class="explain" id="how-it-works-islamic">
-  <div class="wrap explain-grid">
-    <div class="explain-copy">
-      <span class="eyebrow">What is Islamic home finance?</span>
-      <h2>A home, <em class="s">without riba.</em></h2>
-      <p>Islamic home finance - sometimes called an Islamic home loan or halal mortgage - lets you buy a home without paying interest. Instead, the funder earns rent or an agreed profit through a Shariah-approved structure.</p>
-      <p class="riba">In Australia, these products are offered by specialist Islamic funders and regulated under the same consumer credit laws as conventional finance.</p>
-      <div class="cta-row"><a class="btn btn-primary" href="#book">Book a call <svg><use href="#i-arrow"/></svg></a><a class="btn btn-ghost" href="#">Read the full guide</a></div>
-    </div>
-    <div class="structs">
-      <article class="struct">
-        <div class="struct-head"><h3>Ijarah</h3><span class="ar">إجارة</span><span class="aka">Lease to own</span></div>
-        <div class="flow"><div>The funder and you buy the home together</div><div>You live in it and pay rent on the funder's share</div><div>Extra payments buy out their share over time</div></div>
-      </article>
-      <article class="struct">
-        <div class="struct-head"><h3>Diminishing Musharakah</h3><span class="ar">مشاركة متناقصة</span><span class="aka">Shared ownership</span></div>
-        <p>Each repayment buys more of the home. Your share grows until it's all yours.</p>
-        <div class="share" aria-live="polite">
-          <div class="share-bar"><span class="you" id="shYou" style="flex-basis:20%">You 20%</span><span class="them" id="shThem" style="flex-basis:80%">Funder 80%</span></div>
-          <small id="shLbl">Day one: your deposit</small>
-        </div>
-      </article>
-      <article class="struct">
-        <div class="struct-head"><h3>Murabaha</h3><span class="ar">مرابحة</span><span class="aka">Cost plus profit</span></div>
-        <div class="flow"><div>The funder buys the property</div><div>They sell it to you at an agreed, fixed profit</div><div>You pay it off in instalments - no interest</div></div>
-      </article>
-      <p class="ph-note">Structures vary by funder. [Muneer to confirm wording and which structures our panel uses.]</p>
+<!-- WHAT IS: a simple answer box for AEO - question as the heading, a direct 2-3 sentence answer straight under it -->
+<section class="answer-sec" id="how-it-works-islamic" style="padding-top:0">
+  <div class="wrap">
+    <div class="answer">
+      <div class="answer-photo ph light"><svg class="ph-icon"><use href="#i-home"/></svg><div class="ph-tag"><svg><use href="#i-cam"/></svg>Photo: Australian family home, street view</div></div>
+      <div class="answer-body">
+        <span class="answer-label"><svg><use href="#i-chat"/></svg>Quick answer</span>
+        <h2>What is <em class="s">Islamic home finance?</em></h2>
+        <p class="answer-lead">Islamic home finance, often called an Islamic home loan or halal mortgage, lets you buy a home without paying interest (riba).</p>
+        <p>Instead, the funder earns rent or an agreed profit through a Shariah-approved structure. In Australia, these products are offered by specialist Islamic funders and regulated under the same consumer credit laws as conventional finance.</p>
+        <a class="text-link" href="#">Read the full guide <svg><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
   </div>
 </section>
@@ -977,12 +947,7 @@ input[type=range] { width: 100%; min-width: 0; }
   var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) jl.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); }); }, { rootMargin: '-45% 0px -50% 0px' });
   jl.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
 
-  // Diminishing Musharakah: animate your share growing
-  var steps = [[20, 'Day one: your deposit'], [45, 'Year [#]: each repayment buys more'], [75, 'Year [#]: most of it is yours'], [100, 'The end: the home is all yours']], si = 0;
-  var you = document.getElementById('shYou'), them = document.getElementById('shThem'), lbl = document.getElementById('shLbl');
-  function share() { var p = steps[si][0]; you.style.flexBasis = p + '%'; them.style.flexBasis = (100 - p) + '%'; you.textContent = 'You ' + p + '%'; them.textContent = p < 100 ? 'Funder ' + (100 - p) + '%' : ''; lbl.textContent = steps[si][1]; si = (si + 1) % steps.length; }
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce) setInterval(share, 2200);
 
   // Estimator: user-entered assumed rate, standard amortisation, no fees
   var price = document.getElementById('c-price'), dep = document.getElementById('c-dep'), rate = document.getElementById('c-rate'), term = 30;

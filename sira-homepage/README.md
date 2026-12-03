@@ -21,7 +21,7 @@ An alternative design for the Islamic Home Finance category page, using Option A
 - Hero: keyword H1, one primary CTA, Google rating, WhatsApp link and a "Reviewed by" compliance line. The iStock comp is replaced by an on-audience photo brief.
 - A sticky jump nav for the long page.
 - The six stages are moved up so visitors self-select first, and the cards turn into compact rows on phones.
-- "What is Islamic home finance?" shows Ijarah, Diminishing Musharakah (animated ownership bar) and Murabaha as simple steps.
+- "What is Islamic home finance?" is a simple AEO answer box: the question as the H2 with a direct answer underneath, same content as the current page.
 - The comparison table turns into labelled cards on phones.
 - An interactive repayment estimator: the user enters their own assumed rate (Sira never publishes one), it flags a deposit under 20%, and the numbers are passed into the form. Disclaimer to be approved by compliance.
 - Why Sira is backed by proof stats.
