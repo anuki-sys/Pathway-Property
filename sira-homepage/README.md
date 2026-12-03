@@ -33,7 +33,7 @@ An alternative design for the Islamic Home Finance category page, using Option A
 
 An alternative design for the First Home Buyers page, with four redesigned sections:
 
-- "This page is for you if you're..." is now a selector where visitors tick what applies. Each tick shows what the broker will focus on and is passed into the form.
+- "This page is for you if you're..." is now a simple static list. Each situation has an icon and a line on how we help, with nothing to tick and no CTA.
 - "How much do you need?" is now a featured deposit card plus cost cards, each tagged with when you pay it. It replaces the table.
 - Grants and schemes are now cards. Each shows who runs the scheme and a clear verdict on whether it works with Islamic finance: "Any funder" or "Check funder".
 - Related pages are now a light "Keep exploring" row of text links instead of a dark band of buttons.

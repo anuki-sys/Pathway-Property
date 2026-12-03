@@ -596,30 +596,22 @@ input[type=range] { width: 100%; min-width: 0; }
 .hero-checks li { display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; font-weight: 500; color: var(--cyprus); }
 .hero-checks svg { width: 18px; height: 18px; color: var(--elm); flex: none; }
 
-/* 1. "Sounds like you?" - tick what applies, see what we'll focus on */
+/* 1. "This page is for you if you're..." - static list */
 .fit { background: var(--cyprus); }
-.fit-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 48px; align-items: start; }
-.fit-copy { display: grid; gap: 16px; position: sticky; top: 150px; }
+.fit-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 48px; align-items: center; }
+.fit-copy { display: grid; gap: 16px; }
 .fit-copy .eyebrow { color: var(--ecru); }
-.fit-copy h2 { color: var(--alabaster); font-size: clamp(32px, 4.2vw, 50px); max-width: 12ch; }
+.fit-copy h2 { color: var(--alabaster); font-size: clamp(32px, 4.2vw, 52px); max-width: 11ch; }
 .fit-copy h2 em.s { color: var(--almond); }
-.fit-copy p { color: var(--on-dark-muted); max-width: 40ch; }
-.fit-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.fit-opt { width: 100%; display: grid; grid-template-columns: 44px 1fr 28px; gap: 14px; align-items: center; text-align: left; background: rgba(245,242,235,.06); border: 1.5px solid rgba(245,242,235,.14); border-radius: var(--r-md); padding: 14px 16px; color: var(--alabaster); font: 500 16px/1.4 var(--f-sans); cursor: pointer; transition: background .15s, border-color .15s; }
-.fit-opt:hover { border-color: rgba(197,176,133,.6); }
-.fit-opt .ic { width: 44px; height: 44px; border-radius: 12px; background: rgba(197,176,133,.18); color: var(--ecru); display: grid; place-items: center; }
-.fit-opt .ic svg { width: 22px; height: 22px; }
-.fit-opt .box { width: 26px; height: 26px; border-radius: 8px; border: 1.5px solid rgba(245,242,235,.4); display: grid; place-items: center; }
-.fit-opt .box svg { width: 16px; height: 16px; opacity: 0; color: var(--cyprus); }
-.fit-opt[aria-pressed="true"] { background: var(--alabaster); border-color: var(--alabaster); color: var(--cyprus); }
-.fit-opt[aria-pressed="true"] .ic { background: #e8f1ef; color: var(--elm); }
-.fit-opt[aria-pressed="true"] .box { background: var(--almond); border-color: var(--almond); }
-.fit-opt[aria-pressed="true"] .box svg { opacity: 1; }
-.fit-opt small { display: block; font-size: 13.5px; color: var(--elm); margin-top: 4px; font-weight: 400; }
-.fit-opt:not([aria-pressed="true"]) small { display: none; }
-.fit-sum { margin-top: 14px; border: 1px dashed rgba(197,176,133,.5); border-radius: var(--r-md); padding: 16px 18px; display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; justify-content: space-between; color: var(--on-dark-muted); font-size: 14.5px; }
-.fit-sum b { color: var(--almond); }
-@media (max-width: 900px) { .fit-grid { grid-template-columns: 1fr; gap: 28px; } .fit-copy { position: static; } }
+.fit-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.fit-list li { display: grid; grid-template-columns: 48px 1fr; gap: 18px; align-items: start; padding: 20px 0; border-top: 1px solid rgba(245,242,235,.14); }
+.fit-list li:last-child { border-bottom: 1px solid rgba(245,242,235,.14); }
+.fit-list .ic { width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid rgba(197,176,133,.5); color: var(--ecru); display: grid; place-items: center; }
+.fit-list .ic svg { width: 22px; height: 22px; }
+.fit-list b { display: block; color: var(--alabaster); font-size: 19px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+.fit-list p { color: var(--on-dark-muted); font-size: 14.5px; margin-top: 4px; }
+@media (max-width: 900px) { .fit-grid { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 560px) { .fit-list li { grid-template-columns: 40px 1fr; gap: 14px; padding: 16px 0; } .fit-list .ic { width: 40px; height: 40px; } .fit-list .ic svg { width: 19px; height: 19px; } .fit-list b { font-size: 17px; } }
 
 /* 2. How much do you need - deposit featured, other costs as a checklist of cards */
 .costs { display: grid; grid-template-columns: 1fr 1.6fr; gap: 14px; }
@@ -830,24 +822,20 @@ input[type=range] { width: 100%; min-width: 0; }
   </div>
 </section>
 
-<!-- 1. REVISED: "This page is for you if you're..." becomes a tick-what-applies selector. Each tick shows what we'll do and carries into the form -->
+<!-- 1. REVISED: "This page is for you if you're..." as a simple static list - nothing to tick, no CTA -->
 <section class="fit" id="fit">
   <div class="wrap fit-grid">
     <div class="fit-copy">
       <span class="eyebrow">Is this you?</span>
       <h2>This page is for you <em class="s">if you're...</em></h2>
-      <p>Tick everything that applies. We'll show you what we'd focus on, and your broker will see it before your call.</p>
     </div>
-    <div>
-      <ul class="fit-list">
-        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Renting"><span class="ic"><svg><use href="#i-home"/></svg></span><span>Renting and ready to buy your first home<small>We'll compare your rent to a realistic repayment and set a target date.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
-        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Saving a deposit"><span class="ic"><svg><use href="#i-wallet"/></svg></span><span>Saving for a deposit and want to know your target<small>We'll set your deposit target, including costs, and a plan to reach it.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
-        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Buying with partner/family"><span class="ic"><svg><use href="#i-users"/></svg></span><span>Buying with a partner or family member<small>We'll explain joint ownership and how each income is assessed.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
-        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="House-and-land / new build"><span class="ic"><svg><use href="#i-build"/></svg></span><span>Looking at a house-and-land package or new build<small>We'll check construction finance and the First Home Owner Grant.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
-        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Self-employed / variable income"><span class="ic"><svg><use href="#i-brief"/></svg></span><span>Self-employed or on variable income<small>We'll match you with funders that suit how you're paid.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
-      </ul>
-      <div class="fit-sum"><span id="fitSum">Nothing ticked yet.</span><a class="btn btn-almond" href="#book">Book a call <svg><use href="#i-arrow"/></svg></a></div>
-    </div>
+    <ul class="fit-list">
+        <li><span class="ic"><svg><use href="#i-home"/></svg></span><div><b>Renting and ready to buy your first home</b><p>We'll compare your rent to a realistic repayment and set a target date.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-wallet"/></svg></span><div><b>Saving for a deposit and want to know your target</b><p>We'll set your deposit target, including costs, and a plan to reach it.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-users"/></svg></span><div><b>Buying with a partner or family member</b><p>We'll explain joint ownership and how each income is assessed.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-build"/></svg></span><div><b>Looking at a house-and-land package or new build</b><p>We'll check construction finance and the First Home Owner Grant.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-brief"/></svg></span><div><b>Self-employed or on variable income</b><p>We'll match you with funders that suit how you're paid.</p></div></li>
+    </ul>
   </div>
 </section>
 
@@ -1035,8 +1023,6 @@ input[type=range] { width: 100%; min-width: 0; }
           <label for="f-mobile">Mobile<input id="f-mobile" name="mobile" type="tel" autocomplete="tel" placeholder="04XX XXX XXX" required></label>
           <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required></label>
           <label for="f-state">State<select id="f-state" name="state"><option value="">Select your state</option><option>NSW</option><option>VIC</option><option>QLD</option><option>WA</option><option>SA</option><option>TAS</option><option>ACT</option><option>NT</option></select></label>
-          <input type="hidden" id="f-fit" name="situation">
-          <p class="full form-note" id="fitNote" style="text-align:left;display:none"></p>
           <div class="full"><button class="btn btn-almond" type="submit">Continue <svg><use href="#i-arrow"/></svg></button></div>
           <p class="form-note">No obligation. [Confirm: no credit check at this step]</p>
         </form>
@@ -1084,17 +1070,6 @@ input[type=range] { width: 100%; min-width: 0; }
   var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) jl.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); }); }, { rootMargin: '-45% 0px -50% 0px' });
   jl.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
 
-  // Is this you? Tick what applies; carried into the form for the broker
-  var opts = document.querySelectorAll('.fit-opt'), sum = document.getElementById('fitSum'), note = document.getElementById('fitNote');
-  function upd() {
-    var on = [].filter.call(opts, function (o) { return o.getAttribute('aria-pressed') === 'true'; }).map(function (o) { return o.dataset.fit; });
-    sum.innerHTML = on.length ? 'You ticked <b>' + on.length + '</b>. Your broker will see this before your call.' : 'Nothing ticked yet.';
-    document.getElementById('f-fit').value = on.join(', ');
-    note.style.display = on.length ? 'block' : 'none';
-    note.textContent = 'Your situation: ' + on.join(', ');
-  }
-  opts.forEach(function (o) { o.addEventListener('click', function () { o.setAttribute('aria-pressed', o.getAttribute('aria-pressed') !== 'true'); upd(); }); });
-
   var reviews = [{ n: 'Alaa Hafda', w: '2 months ago', t: "I had a really positive experience working with Muneer. As someone who isn't an expert in lending and mortgages, I appreciated how patient he was in explaining everything and helping me understand my options. He was upfront, transparent, and genuinely seemed to care about helping me make the right financial decision rather than pushing me into something I wasn't ready for. I left the process feeling informed and supported, and I look forward to reconnecting with him in the future." }];
   for (var i = 2; i <= 6; i++) reviews.push({ n: '[#] Reviewer name', w: 'First home buyer', t: '[#] Google review from a first home buyer, copied word for word.', ph: true });
   var track = document.getElementById('track');
@@ -1116,7 +1091,7 @@ input[type=range] { width: 100%; min-width: 0; }
     });
   }
   demo('guideForm', 'Thanks. On the live site the guide is emailed and the lead lands in the CRM.', 'Please add your name and email.', 'guide-done');
-  demo('leadForm', 'Thanks. On the live site this continues to step 2 and lands in the CRM with your situation attached.', 'Please add your name, mobile and email to continue.', 'form-done');
+  demo('leadForm', 'Thanks. On the live site this continues to step 2 and lands in the CRM.', 'Please add your name, mobile and email to continue.', 'form-done');
 })();
 </script>
 <script type="application/ld+json">
