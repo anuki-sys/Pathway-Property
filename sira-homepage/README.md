@@ -47,3 +47,17 @@ The same page as `islamic-home-finance.html` with a different first fold:
 - A centred hero (rating, H1, lede, two CTAs) above a wide photo banner. A "Where are you at?" bar on the banner holds six quick links (First home, Upgrading, Investing, Refinancing, Using equity, Building).
 - The "What is Islamic home finance?" answer is an editorial strip straight under the hero: the question on the left and the answer on the right, with three fact chips and the trust line (funders compared, no upfront broker fee, reviewed by). There's no separate card or photo.
 - Everything below the jump nav is unchanged from Option B.
+
+## Refinance and Switch page (`refinance.html`)
+
+An alternative design for the Refinance page with a new first fold:
+
+- The hero has one message and one primary CTA. The two stacked "Which describes you?" cards with buttons have been removed from the hero.
+- Straight under the hero, a single split band shows the two ways in: "On conventional finance - Switch to Islamic finance" (dark) and "Already with an Islamic funder - Check you're still on a fair deal" (light). Each half links to its section and sets the goal on the final form.
+- The rest of the page:
+  - A simple AEO answer box.
+  - The switch steps, with the copy on the left and three cards on the right.
+  - A Loyalty Check with the explainer and a dark-band form.
+  - "What it costs" as cost cards with "who charges it" tags.
+  - A 5-step switch path, the Switch Roadmap guide, Why Sira, reviews and FAQs.
+  - "Keep exploring" links and the final form.
