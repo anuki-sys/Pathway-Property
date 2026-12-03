@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Islamic Finance for First Home Buyers Australia | Sira</title>
+<meta name="description" content="Buy your first home with Shariah-compliant finance. We work out your deposit and costs, check the grants you're entitled to and compare Islamic funders, Australia-wide.">
+<link rel="canonical" href="https://www.sirafinance.com.au/islamic-home-finance/first-home-buyers/">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Naskh+Arabic:wght@500&display=swap">
+<style>
+/* First Home Buyers page. Shares the Sira brand system with option-a.html and islamic-home-finance.html. */
+:root {
+  --elm: #206e65;
+  --cyprus: #0f3e3a;
+  --ink: #010a09;
+  --alabaster: #f5f2eb;
+  --almond: #feeacd;
+  --ecru: #c5b085;
+  --card: #ffffff;
+  --line: #e4ded1;
+  --muted: #4d5a57;
+  --on-dark-muted: #b9c8c4;
+  --f-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --f-arabic: "Noto Naskh Arabic", "Geeza Pro", "Arial", serif;
+  --r-lg: 20px;
+  --r-md: 14px;
+  --r-sm: 10px;
+  --wrap: 1180px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--alabaster); color: var(--ink); font: 400 16px/1.55 var(--f-sans); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3, h4 { margin: 0; color: var(--cyprus); line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance; font-weight: 600; }
+p { margin: 0; }
+em.s { font-family: var(--f-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--elm); }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+section { padding-block: 96px; }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--elm); }
+.sec-head { display: grid; gap: 14px; justify-items: center; text-align: center; margin-bottom: 48px; }
+.sec-head h2 { font-size: clamp(32px, 4.4vw, 50px); max-width: 18ch; }
+.sec-head p { color: var(--muted); max-width: 56ch; }
+.ph-note { font-size: 12px; color: var(--muted); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 10px; font: 600 15px/1 var(--f-sans); text-decoration: none; border: 1.5px solid transparent; cursor: pointer; transition: transform .15s ease, background .15s ease; white-space: nowrap; }
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--ecru); outline-offset: 2px; }
+.btn-primary { background: var(--cyprus); color: var(--alabaster); }
+.btn-primary:hover { background: var(--elm); }
+.btn-ghost { background: transparent; color: var(--cyprus); border-color: var(--cyprus); }
+.btn-light { background: var(--alabaster); color: var(--cyprus); }
+.btn-almond { background: var(--almond); color: var(--cyprus); }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 44px; }
+
+/* Announcement + nav */
+.topbar { background: var(--cyprus); color: var(--alabaster); font-size: 14px; font-weight: 500; text-align: center; }
+.topbar a { display: block; padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); text-decoration: none; }
+.topbar a { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
+.topbar .go { color: var(--almond); text-decoration: underline; text-underline-offset: 3px; }
+.topbar .live { display: inline-flex; align-items: center; gap: 6px; background: var(--almond); color: var(--cyprus); font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border-radius: 999px; padding: 3px 9px 3px 8px; }
+.topbar .live i { width: 7px; height: 7px; border-radius: 50%; background: #d64545; animation: pulse 1.6s ease-in-out infinite; }
+@media (max-width: 560px) { .topbar .tb-more { display: none; } }
+@keyframes pulse { 50% { opacity: .35; } }
+header.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(245, 242, 235, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+header.nav .wrap { display: flex; align-items: center; gap: 24px; height: 72px; }
+.logo img { height: 34px; width: auto; }
+.nav-links { display: flex; gap: 22px; margin-left: auto; font-size: 14.5px; font-weight: 500; color: var(--cyprus); }
+.nav-links a { text-decoration: none; }
+.nav-links a:hover { color: var(--elm); }
+.nav-cta { padding: 11px 16px; font-size: 14px; }
+.menu-btn { display: none; margin-left: auto; background: none; border: 1.5px solid var(--cyprus); border-radius: 8px; padding: 8px 10px; color: var(--cyprus); font: 600 14px var(--f-sans); }
+@media (max-width: 1020px) {
+  .nav-links { display: none; position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--alabaster); border-bottom: 1px solid var(--line); padding: 8px max(20px, env(safe-area-inset-left, 0px)) 16px; }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .menu-btn { display: block; }
+  .nav-cta { display: none; }
+}
+
+/* Photo placeholder: stands in for a real photo until the shoot or stock is chosen */
+.ph { position: relative; overflow: hidden; background:
+  radial-gradient(120% 90% at 85% 0%, rgba(197, 176, 133, .38), transparent 60%),
+  linear-gradient(160deg, #2a7a70 0%, var(--cyprus) 100%); color: var(--alabaster); }
+.ph::before { content: ""; position: absolute; inset: 0; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 1px, transparent 1px 14px); }
+.ph .ph-tag { position: absolute; left: 12px; bottom: 12px; right: 12px; font-size: 12px; line-height: 1.35; color: var(--almond); display: flex; gap: 6px; align-items: flex-start; }
+.ph .ph-tag svg { width: 14px; height: 14px; flex: none; margin-top: 1px; }
+.ph .ph-icon { position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; transform: translate(-50%, -60%); opacity: .55; }
+.ph.light { background: radial-gradient(120% 90% at 15% 0%, rgba(254,234,205,.9), transparent 60%), linear-gradient(160deg, #e9e2d2, #d9cfb9); color: var(--cyprus); }
+.ph.light .ph-tag { color: var(--cyprus); }
+
+/* Hero */
+.hero { padding-block: 56px 72px; }
+.hero-grid { display: grid; grid-template-columns: 1.02fr 1fr; gap: 48px; align-items: center; }
+.badge { display: inline-flex; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; color: var(--cyprus); }
+.stars { color: var(--ecru); letter-spacing: 1px; }
+.hero h1 { font-size: clamp(40px, 4.9vw, 62px); margin-top: 22px; }
+.hero h1 em.s { font-size: 1.06em; }
+.hero-lede { margin-top: 22px; font-size: 18px; color: var(--muted); max-width: 46ch; }
+.hero .cta-row { justify-content: flex-start; margin-top: 30px; }
+.collage { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(6, minmax(0, 1fr)); gap: 12px; aspect-ratio: 1 / 1.02; max-width: 100%; }
+.collage .ph { border-radius: var(--r-lg); min-height: 0; }
+.collage .ph .ph-icon { transform: translate(-50%, -50%); }
+.collage .c1 { grid-column: 1 / 4; grid-row: 1 / 5; border-radius: 120px 20px 20px 20px; }
+.collage .c2 { grid-column: 4 / 7; grid-row: 1 / 3; }
+.collage .c3 { grid-column: 4 / 7; grid-row: 3 / 7; border-radius: 20px 20px 120px 20px; }
+.collage .c4 { grid-column: 1 / 4; grid-row: 5 / 7; }
+.collage .c3 .ph-tag { right: 64px; }
+@media (max-width: 560px) { .collage { gap: 8px; } .collage .ph .ph-icon { width: 40px; height: 40px; } .collage .ph .ph-tag { font-size: 10.5px; left: 8px; right: 8px; bottom: 8px; } .collage .c1 { border-radius: 70px 16px 16px 16px; } .collage .c3 { border-radius: 16px 16px 70px 16px; } .collage .c3 .ph-tag { right: 36px; } }
+@media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
+
+/* Intent options */
+.intent { padding-block: 0 88px; }
+.intent-box { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 28px; display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: start; }
+.intent-box h2 { font-size: 26px; }
+.intent-box h2 + p { margin-top: 8px; color: var(--muted); font-size: 14.5px; }
+.intent-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.intent-list a { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 16px 18px; border: 1.5px solid var(--line); border-radius: var(--r-md); text-decoration: none; font-weight: 600; color: var(--cyprus); font-size: 15px; transition: border-color .15s, background .15s; min-width: 0; }
+.intent-list a:hover { border-color: var(--elm); background: #f1f7f5; }
+.intent-list a svg { width: 16px; height: 16px; flex: none; color: var(--elm); }
+@media (max-width: 960px) { .intent-box { grid-template-columns: 1fr; } .intent-list { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .intent-list { grid-template-columns: 1fr; } }
+
+/* Proof: stats + video testimonials */
+.proof { padding-block: 0 96px; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 24px; display: grid; gap: 8px; align-content: space-between; min-height: 150px; }
+.stat b { font-size: clamp(34px, 3.6vw, 46px); font-weight: 600; color: var(--cyprus); letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.stat span { font-size: 14px; color: var(--muted); }
+.stat.feature { background: var(--cyprus); border-color: var(--cyprus); }
+.stat.feature b { color: var(--almond); }
+.stat.feature span { color: var(--on-dark-muted); }
+.videos { margin-top: 36px; display: grid; grid-template-columns: 200px repeat(4, minmax(0, 1fr)); gap: 14px; align-items: stretch; }
+.videos-intro { display: grid; gap: 10px; align-content: center; }
+.videos-intro h3 { font-size: 24px; }
+.videos-intro p { color: var(--muted); font-size: 14.5px; }
+.video { position: relative; border-radius: var(--r-md); overflow: hidden; aspect-ratio: 4 / 5; text-decoration: none; display: block; max-width: 100%; }
+.video .ph { position: absolute; inset: 0; }
+.play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 58px; height: 58px; border-radius: 50%; background: rgba(245,242,235,.95); color: var(--cyprus); display: grid; place-items: center; z-index: 2; transition: transform .2s; }
+.video:hover .play { transform: translate(-50%, -50%) scale(1.07); }
+.play svg { width: 20px; height: 20px; margin-left: 3px; }
+.video-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 14px 14px; background: linear-gradient(to top, rgba(1,10,9,.8), transparent); color: var(--alabaster); font-size: 14px; z-index: 2; }
+.video-cap b { display: block; font-size: 15px; }
+.video-cap span { color: var(--almond); font-size: 12.5px; }
+@media (max-width: 960px) { .stats { grid-template-columns: 1fr 1fr; } .videos { grid-template-columns: repeat(4, minmax(0, 1fr)); } .videos-intro { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .stat { padding: 18px; min-width: 0; } .stat b { font-size: 30px; } .videos { grid-template-columns: 1fr 1fr; } }
+
+/* Mission */
+.mission { background: var(--cyprus); color: var(--alabaster); position: relative; overflow: hidden; }
+.mission::after { content: "سيرة"; position: absolute; right: -2%; bottom: -12%; font-family: var(--f-arabic); font-size: clamp(180px, 26vw, 380px); color: rgba(254, 234, 205, .05); line-height: 1; pointer-events: none; }
+.mission .wrap { position: relative; z-index: 1; }
+.mission .eyebrow { color: var(--ecru); }
+.definition { display: grid; width: fit-content; max-width: 100%; gap: 2px; border-left: 2px solid var(--ecru); padding: 4px 0 4px 18px; margin: 26px 0 30px; }
+.definition .word { font-family: var(--f-serif); font-style: italic; font-size: 34px; color: var(--almond); line-height: 1.1; }
+.definition .word span { font-family: var(--f-arabic); font-style: normal; font-size: 26px; margin-left: 10px; color: var(--ecru); }
+.definition .pos { font-size: 13px; color: var(--on-dark-muted); letter-spacing: .04em; }
+.definition .mean { font-size: 16px; color: var(--alabaster); }
+.mission-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+.mission h2 { color: var(--alabaster); font-size: clamp(34px, 4.6vw, 56px); max-width: 15ch; }
+.mission h2 em.s { color: var(--almond); }
+.mission-body { margin-top: 22px; display: grid; gap: 16px; color: var(--on-dark-muted); max-width: 56ch; font-size: 17px; }
+.mission-body strong { color: var(--alabaster); font-weight: 600; }
+.mission .cta-row { justify-content: flex-start; }
+.mission-side { display: grid; gap: 14px; }
+.gap-stat { border: 1px solid rgba(197,176,133,.45); background: rgba(1,10,9,.18); border-radius: var(--r-lg); padding: 24px; display: grid; grid-template-columns: auto 1fr; gap: 10px 22px; align-items: center; }
+.gap-stat small { grid-column: 1 / -1; }
+@media (max-width: 480px) { .gap-stat { grid-template-columns: 1fr; } }
+.gap-stat b { font-size: 60px; line-height: 1; color: var(--almond); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.gap-stat p { color: var(--alabaster); }
+.gap-stat small { color: var(--on-dark-muted); font-size: 12px; }
+.podcast { display: grid; grid-template-columns: 110px 1fr; gap: 18px; align-items: center; background: rgba(245,242,235,.07); border-radius: var(--r-lg); padding: 16px; text-decoration: none; transition: background .15s; }
+.podcast:hover { background: rgba(245,242,235,.12); }
+.podcast .ph { aspect-ratio: 1; border-radius: var(--r-sm); background: linear-gradient(160deg, var(--ecru), #8f7a52); max-width: 100%; }
+.podcast .ph .ph-icon { opacity: .8; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+.podcast small { font-size: 12px; color: var(--ecru); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.podcast b { display: block; color: var(--alabaster); font-size: 17px; margin: 4px 0; }
+.podcast span { color: var(--on-dark-muted); font-size: 14px; }
+.community { display: flex; gap: 14px; }
+.community div { flex: 1; background: rgba(245,242,235,.07); border-radius: var(--r-md); padding: 16px; }
+.community b { display: block; font-size: 26px; color: var(--almond); font-weight: 600; font-variant-numeric: tabular-nums; }
+.community span { font-size: 13.5px; color: var(--on-dark-muted); }
+@media (max-width: 900px) { .mission-grid { grid-template-columns: 1fr; gap: 36px; } }
+
+/* Why Sira (product) */
+.why-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 28px; align-items: stretch; }
+.founder { position: relative; border-radius: var(--r-lg); overflow: hidden; min-height: 460px; text-decoration: none; display: block; }
+.founder img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.founder::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(1,10,9,.82) 8%, rgba(1,10,9,0) 55%); }
+.founder .play { top: 42%; }
+.founder-cap { position: absolute; left: 22px; right: 22px; bottom: 22px; z-index: 2; color: var(--alabaster); display: grid; gap: 6px; }
+.founder-cap small { color: var(--almond); font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.founder-cap b { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; }
+.founder-cap span { font-size: 13.5px; color: var(--on-dark-muted); }
+.reasons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.reason { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 24px; display: grid; gap: 12px; align-content: start; }
+.reason .ic { width: 44px; height: 44px; border-radius: 12px; background: #e8f1ef; color: var(--elm); display: grid; place-items: center; }
+.reason .ic svg { width: 22px; height: 22px; }
+.reason h3 { font-size: 22px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
+.reason p { color: var(--muted); font-size: 14.5px; }
+.reason p a { color: var(--elm); font-weight: 600; }
+.more { margin-top: 28px; display: grid; gap: 14px; }
+.more-label { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--elm); }
+.chips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.chips li { display: flex; gap: 10px; align-items: flex-start; background: #ece6d8; border-radius: var(--r-md); padding: 12px 14px; font-size: 13.5px; line-height: 1.45; color: var(--muted); min-width: 0; }
+.chips li b { color: var(--cyprus); font-weight: 600; }
+.chips .ic { width: 30px; height: 30px; flex: none; border-radius: 9px; background: var(--card); color: var(--elm); display: grid; place-items: center; }
+.chips .ic svg { width: 17px; height: 17px; }
+.fine { margin: 20px auto 0; max-width: 80ch; text-align: center; font-size: 12px; color: var(--muted); }
+#why .cta-row { margin-top: 32px; }
+@media (max-width: 1000px) { .chips { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .chips { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .why-grid { grid-template-columns: 1fr; } .founder { min-height: 360px; } }
+@media (max-width: 560px) { .reasons { grid-template-columns: 1fr; } }
+
+/* What we finance */
+.tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
+.tab { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px; border: 1.5px solid var(--cyprus); background: transparent; color: var(--cyprus); font: 600 14.5px var(--f-sans); cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--cyprus); color: var(--alabaster); }
+.tab svg { width: 16px; height: 16px; }
+.panel { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+.panel .ph { border-radius: var(--r-lg); min-height: 420px; }
+.panel-body { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 30px; display: grid; gap: 18px; align-content: start; }
+.panel-body h3 { font-size: 28px; }
+.panel-body > p { color: var(--muted); }
+.products { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.products a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--r-sm); text-decoration: none; font-weight: 600; color: var(--cyprus); }
+.products a:hover { border-color: var(--elm); background: #f1f7f5; }
+.products a span { font-weight: 400; color: var(--muted); font-size: 13.5px; }
+.products a svg { width: 16px; height: 16px; color: var(--elm); flex: none; }
+.panel-body .btn { justify-self: start; }
+@media (max-width: 860px) { .panel { grid-template-columns: 1fr; } .panel .ph { min-height: 240px; } }
+
+/* How it works */
+.how { background: #efeadf; }
+.how-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; }
+.how-photo { border-radius: var(--r-lg); overflow: hidden; position: relative; aspect-ratio: 4 / 4.4; max-width: 100%; }
+.how-photo img { width: 100%; height: 100%; object-fit: cover; }
+.how-photo .chip { position: absolute; left: 16px; bottom: 16px; right: 16px; background: rgba(245,242,235,.96); border-radius: var(--r-md); padding: 14px 16px; display: flex; gap: 12px; align-items: center; font-size: 14px; color: var(--cyprus); }
+.how-photo .chip b { display: block; font-size: 15px; }
+.how-photo .chip .dot { width: 10px; height: 10px; border-radius: 50%; background: #2fb36d; box-shadow: 0 0 0 4px rgba(47,179,109,.2); flex: none; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
+.step { position: relative; display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); align-items: start; }
+.step .n { width: 56px; height: 56px; border-radius: 14px; background: var(--cyprus); color: var(--almond); display: grid; place-items: center; font: 600 20px var(--f-sans); font-variant-numeric: tabular-nums; }
+.step h3 { font-size: 20px; }
+.step p { color: var(--muted); font-size: 14.5px; margin-top: 4px; }
+.step .time { display: inline-block; margin-top: 10px; font-size: 12.5px; font-weight: 600; color: var(--elm); background: #e8f1ef; border-radius: 999px; padding: 4px 10px; }
+.how .cta-row { justify-content: flex-start; margin-top: 24px; }
+@media (max-width: 900px) { .how-grid { grid-template-columns: 1fr; } .how-photo { aspect-ratio: 16 / 11; } }
+
+/* Team */
+.team { background: var(--cyprus); }
+.team .sec-head h2 { color: var(--alabaster); }
+.team .sec-head h2 em.s { color: var(--ecru); }
+.team .sec-head p { color: var(--on-dark-muted); }
+.team .eyebrow { color: var(--ecru); }
+.lead-card { display: grid; grid-template-columns: 340px 1fr; gap: 0; background: var(--card); border-radius: var(--r-lg); overflow: hidden; }
+.lead-card img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; background: #e6e6e6; min-height: 380px; }
+.lead-body { padding: 36px; display: grid; gap: 14px; align-content: center; }
+.lead-body .role { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--elm); }
+.lead-body h3 { font-size: 36px; }
+.lead-body p { color: var(--muted); max-width: 60ch; }
+.lead-body blockquote { margin: 4px 0 0; font-family: var(--f-serif); font-style: italic; font-size: 24px; line-height: 1.3; color: var(--cyprus); border-left: 2px solid var(--ecru); padding-left: 16px; }
+.socials { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.socials a { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 600; color: var(--cyprus); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; }
+.socials a:hover { border-color: var(--elm); }
+.socials svg { width: 15px; height: 15px; }
+.lead-body .cta-row { justify-content: flex-start; margin-top: 8px; }
+.members { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+.member { display: grid; grid-template-columns: 150px 1fr; background: var(--card); border-radius: var(--r-lg); overflow: hidden; }
+.member img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; background: #e6e6e6; min-height: 200px; }
+.member div { padding: 22px; display: grid; gap: 6px; align-content: center; }
+.member h4 { font-size: 21px; }
+.member .role { font-size: 13px; color: var(--elm); font-weight: 600; }
+.member p { font-size: 14px; color: var(--muted); }
+.member a { font-size: 13.5px; font-weight: 600; color: var(--elm); }
+@media (max-width: 900px) { .lead-card { grid-template-columns: 1fr; } .lead-card img { aspect-ratio: 4 / 3.4; min-height: 0; height: auto; } .members { grid-template-columns: 1fr; } }
+@media (max-width: 460px) { .member { grid-template-columns: 110px 1fr; } .lead-body { padding: 24px; } }
+
+/* Reviews slider */
+.reviews-top { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 32px; }
+.reviews-top .sec-head { text-align: left; justify-items: start; margin: 0; }
+.g-score { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-md); padding: 12px 16px; }
+.g-score b { font-size: 30px; color: var(--cyprus); font-weight: 600; }
+.g-score span { font-size: 13px; color: var(--muted); display: block; }
+.slider { position: relative; }
+.track { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 42px) / 4); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
+.track::-webkit-scrollbar { display: none; }
+.review { scroll-snap-align: start; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 22px; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.review-head { display: flex; gap: 12px; align-items: center; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--elm); color: var(--alabaster); display: grid; place-items: center; font-weight: 600; flex: none; }
+.review-head b { display: block; font-size: 15px; color: var(--cyprus); }
+.review-head span { font-size: 12.5px; color: var(--muted); }
+.review p { font-size: 14.5px; color: #26302e; display: -webkit-box; -webkit-line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden; }
+.tag { justify-self: start; font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #8a6d2f; background: #f6eedb; border-radius: 6px; padding: 3px 7px; }
+.slider-ctrl { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 22px; }
+.slider-ctrl button { width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid var(--cyprus); background: var(--card); color: var(--cyprus); cursor: pointer; display: grid; place-items: center; }
+.slider-ctrl button svg { width: 16px; height: 16px; }
+.slider-ctrl .count { font-size: 13.5px; color: var(--muted); min-width: 70px; text-align: center; font-variant-numeric: tabular-nums; }
+@media (max-width: 1000px) { .track { grid-auto-columns: calc((100% - 14px) / 2); } }
+@media (max-width: 600px) { .track { grid-auto-columns: 86%; } }
+
+/* FAQ */
+.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 1000px; margin: 0 auto; align-items: start; }
+details { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-md); }
+summary { list-style: none; cursor: pointer; padding: 18px 20px; display: flex; justify-content: space-between; gap: 14px; font-weight: 600; color: var(--cyprus); font-size: 15.5px; }
+summary::-webkit-details-marker { display: none; }
+summary svg { width: 18px; height: 18px; flex: none; transition: transform .2s; color: var(--elm); margin-top: 2px; }
+details[open] summary svg { transform: rotate(45deg); }
+details p { padding: 0 20px 18px; color: var(--muted); font-size: 14.5px; }
+@media (max-width: 760px) { .faq-grid { grid-template-columns: 1fr; } }
+
+/* Final CTA + form */
+.final { padding-block: 0 96px; }
+.final-card { display: grid; grid-template-columns: 1.05fr 1fr; background: var(--cyprus); border-radius: 28px; overflow: hidden; }
+.final-copy { padding: 48px; display: grid; gap: 18px; align-content: start; }
+.final-copy h2 { color: var(--alabaster); font-size: clamp(34px, 4.2vw, 52px); }
+.final-copy h2 em.s { color: var(--almond); }
+.final-copy > p { color: var(--on-dark-muted); }
+#leadForm { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 6px; }
+#leadForm label { display: grid; gap: 6px; font-size: 13.5px; font-weight: 600; color: var(--alabaster); min-width: 0; }
+input, select { width: 100%; font: 400 15px var(--f-sans); padding: 13px 14px; border-radius: var(--r-sm); border: 1px solid transparent; background: var(--alabaster); color: var(--ink); }
+.full { grid-column: 1 / -1; }
+#leadForm .btn { justify-content: center; width: 100%; padding: 16px; font-size: 16px; }
+.form-note { grid-column: 1 / -1; font-size: 13px; color: var(--on-dark-muted); text-align: center; }
+.form-done { grid-column: 1 / -1; background: rgba(254,234,205,.12); color: var(--almond); border-radius: var(--r-sm); padding: 12px 14px; font-size: 14px; }
+.final-visual { position: relative; min-height: 420px; }
+.final-visual .ph { position: absolute; inset: 0; background: linear-gradient(160deg, #c9b78f, #7e6a45); }
+.final-visual .quote { position: absolute; left: 24px; right: 24px; bottom: 24px; z-index: 2; background: rgba(245,242,235,.96); border-radius: var(--r-md); padding: 16px 18px; display: grid; gap: 6px; color: var(--cyprus); font-size: 14px; }
+.final-visual .quote b { font-family: var(--f-serif); font-style: italic; font-weight: 400; font-size: 21px; line-height: 1.25; }
+@media (max-width: 900px) { .final-card { grid-template-columns: 1fr; } .final-visual { min-height: 260px; order: -1; } .final-copy { padding: 28px 22px; } }
+@media (max-width: 480px) { #leadForm { grid-template-columns: 1fr; } }
+
+/* Footer */
+footer { background: var(--cyprus); color: var(--on-dark-muted); font-size: 14px; }
+footer .wrap { padding-block: 64px 40px; }
+.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 0.8fr; gap: 32px; }
+footer h4 { color: var(--alabaster); font-size: 14px; font-weight: 600; letter-spacing: 0; margin-bottom: 14px; }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+footer a { text-decoration: none; }
+footer a:hover { color: var(--alabaster); }
+.foot-brand img { height: 40px; width: auto; }
+.foot-brand p { margin-top: 14px; color: var(--alabaster); max-width: 30ch; }
+.news { display: flex; gap: 8px; margin-top: 18px; max-width: 340px; }
+.news input { flex: 1; min-width: 0; padding: 11px 12px; }
+.news .btn { padding: 11px 16px; background: var(--elm); color: var(--alabaster); }
+.legal { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(245,242,235,.15); display: grid; gap: 14px; font-size: 12px; line-height: 1.6; }
+.legal b { color: var(--alabaster); font-size: 12.5px; }
+@media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-brand { grid-column: 1 / -1; } }
+
+/* Floating WhatsApp */
+.wa { position: fixed; right: max(18px, calc(env(safe-area-inset-right, 0px) + 12px)); bottom: max(18px, calc(env(safe-area-inset-bottom, 0px) + 12px)); z-index: 30; display: inline-flex; align-items: center; gap: 8px; background: var(--elm); color: var(--alabaster); text-decoration: none; padding: 12px 16px; border-radius: 999px; font-weight: 600; font-size: 14.5px; box-shadow: 0 10px 30px rgba(15,62,58,.3); }
+.wa svg { width: 20px; height: 20px; }
+@media (max-width: 520px) { .wa span { display: none; } .wa { padding: 14px; } }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+@media (max-width: 640px) { section { padding-block: 64px; } .sec-head { margin-bottom: 32px; } }
+
+/* v4 additions */
+.hero-proof { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.proof-line { font-size: 14.5px; font-weight: 600; color: var(--cyprus); display: inline-flex; gap: 8px; align-items: center; }
+.text-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14.5px; font-weight: 600; color: var(--elm); text-decoration: underline; text-underline-offset: 3px; }
+.text-link svg { width: 18px; height: 18px; }
+.collage a.ph { display: block; text-decoration: none; transition: transform .2s; }
+.collage a.ph:hover { transform: scale(1.015); }
+.review p { -webkit-line-clamp: 9; font-size: 13.5px; }
+.review { padding: 18px; }
+.mission h2 { max-width: 16ch; }
+.mission .definition { margin: 22px 0 6px; }
+.mission .definition .mean { max-width: 44ch; }
+.pillars { display: grid; gap: 10px; }
+.pillar { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; background: rgba(245,242,235,.07); border-radius: var(--r-md); padding: 16px; }
+.pillar .ic { width: 44px; height: 44px; border-radius: 12px; background: rgba(197,176,133,.18); color: var(--ecru); display: grid; place-items: center; }
+.pillar .ic svg { width: 22px; height: 22px; }
+.pillar b { display: block; color: var(--alabaster); font-size: 18px; font-weight: 600; }
+.pillar p { color: var(--on-dark-muted); font-size: 14.5px; margin-top: 2px; }
+.proof-label { margin-top: 10px; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ecru); }
+.fin-banner { border-radius: var(--r-lg); aspect-ratio: 21 / 6; max-width: 100%; margin-bottom: 16px; }
+.fin-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.fin-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 22px; display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; min-width: 0; }
+.fin-card:hover { border-color: var(--elm); transform: translateY(-2px); }
+.fin-card .ic { width: 42px; height: 42px; border-radius: 12px; background: #e8f1ef; color: var(--elm); display: grid; place-items: center; }
+.fin-card .ic svg { width: 22px; height: 22px; }
+.fin-card h3 { font-size: 21px; font-weight: 700; }
+.fin-card p { font-size: 14.5px; color: var(--muted); }
+.fin-card .go { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14.5px; color: var(--elm); }
+.fin-card .go svg { width: 15px; height: 15px; transition: transform .15s; }
+.fin-card:hover .go svg { transform: translateX(3px); }
+@media (max-width: 960px) { .fin-cards { grid-template-columns: 1fr 1fr; } .fin-banner { aspect-ratio: 16 / 7; } }
+@media (max-width: 600px) { .fin-cards { grid-template-columns: 1fr; } }
+.team .cta-row { margin-top: 28px; }
+.faq-list { display: grid; gap: 10px; max-width: 820px; margin: 0 auto; }
+.final-copy h2 { max-width: 14ch; }
+.mbar { display: none; }
+@media (max-width: 640px) {
+  .wa { display: none; }
+  .mbar { display: flex; gap: 8px; position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; padding: 10px max(12px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px)); background: rgba(245,242,235,.96); backdrop-filter: blur(10px); border-top: 1px solid var(--line); }
+  .mbar a { flex: 1; display: inline-flex; justify-content: center; align-items: center; gap: 6px; padding: 13px 10px; border-radius: 10px; font-weight: 600; font-size: 14.5px; text-decoration: none; }
+  .mb-start { background: var(--cyprus); color: var(--alabaster); }
+  .mb-wa { background: var(--elm); color: var(--alabaster); }
+  .mbar svg { width: 18px; height: 18px; }
+  footer .wrap { padding-bottom: 110px; }
+}
+
+/* ---- Islamic Home Finance category page (Option B layout) ---- */
+.crumbs { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.crumbs a { text-decoration: none; color: var(--elm); font-weight: 500; }
+.crumbs span[aria-hidden] { opacity: .5; }
+.hf-hero { padding-block: 36px 64px; }
+.hf-hero .hero-grid { margin-top: 22px; align-items: stretch; }
+.hf-hero h1 { font-size: clamp(40px, 5vw, 64px); margin-top: 18px; max-width: 13ch; }
+.hf-hero .hero-copy { display: grid; align-content: center; }
+.reviewed { margin-top: 18px; display: flex; gap: 10px; align-items: center; font-size: 13px; color: var(--muted); }
+.reviewed img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: 50% 15%; flex: none; }
+.reviewed b { color: var(--cyprus); font-weight: 600; }
+.hero-visual { position: relative; border-radius: 28px 28px 28px 120px; overflow: hidden; min-height: 460px; }
+.hero-visual .ph { position: absolute; inset: 0; }
+.hero-visual .ph-tag { top: 16px; bottom: auto; }
+.float { position: absolute; z-index: 2; background: rgba(245,242,235,.97); color: var(--cyprus); border-radius: var(--r-md); padding: 12px 14px; font-size: 13px; box-shadow: 0 14px 30px rgba(1,10,9,.18); display: flex; gap: 10px; align-items: center; }
+.float b { display: block; font-size: 15px; }
+.float .ic { width: 36px; height: 36px; border-radius: 10px; background: #e8f1ef; color: var(--elm); display: grid; place-items: center; flex: none; }
+.float .ic svg { width: 19px; height: 19px; }
+.float.f1 { right: 18px; bottom: 96px; }
+.float.f2 { right: 18px; bottom: 22px; left: auto; }
+@media (max-width: 900px) { .hero-visual { min-height: 320px; border-radius: 22px 22px 22px 80px; } }
+
+/* Jump nav: sticky on-page links */
+.jump { position: sticky; top: 72px; z-index: 15; background: rgba(245,242,235,.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.jump .wrap { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-block: 10px; }
+.jump .wrap::-webkit-scrollbar { display: none; }
+.jump a { flex: none; font-size: 13.5px; font-weight: 600; color: var(--cyprus); text-decoration: none; padding: 7px 12px; border-radius: 999px; border: 1px solid transparent; }
+.jump a:hover, .jump a.on { border-color: var(--line); background: var(--card); }
+section[id] { scroll-margin-top: 140px; }
+
+/* Stage picker */
+.stage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.stage { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; display: grid; grid-template-rows: auto 1fr; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; min-width: 0; }
+.stage:hover { border-color: var(--elm); transform: translateY(-2px); }
+.stage .ph { aspect-ratio: 16 / 8; }
+.stage .ph .ph-icon { width: 44px; height: 44px; transform: translate(-50%, -70%); }
+.stage-body { padding: 20px 22px 22px; display: grid; gap: 8px; grid-template-rows: auto auto 1fr auto; }
+.stage .for { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--elm); }
+.stage h3 { font-size: 22px; font-weight: 700; }
+.stage p { font-size: 14.5px; color: var(--muted); }
+.stage .go { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14.5px; color: var(--elm); margin-top: 6px; }
+.stage .go svg { width: 15px; height: 15px; transition: transform .15s; }
+.stage:hover .go svg { transform: translateX(3px); }
+@media (max-width: 960px) { .stage-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .stage-grid { grid-template-columns: 1fr; } .stage { grid-template-columns: 112px 1fr; grid-template-rows: none; } .stage .ph { aspect-ratio: auto; min-height: 100%; } .stage .ph .ph-tag { display: none; } .stage .ph .ph-icon { transform: translate(-50%, -50%); width: 34px; height: 34px; } .stage-body { padding: 16px; } .stage h3 { font-size: 19px; } .stage p { font-size: 13.5px; } }
+
+/* Compare table */
+.cmp { max-width: 980px; margin: 0 auto; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+.cmp-row { display: grid; grid-template-columns: 1fr 1.3fr 1.3fr; border-top: 1px solid var(--line); }
+.cmp-row:first-child { border-top: 0; }
+.cmp-row > div { padding: 16px 20px; font-size: 14.5px; display: flex; gap: 10px; align-items: flex-start; }
+.cmp-row .k { font-weight: 600; color: var(--cyprus); }
+.cmp-row .i { background: #f1f7f5; color: var(--cyprus); }
+.cmp-row .c { color: var(--muted); }
+.cmp-row svg { width: 16px; height: 16px; flex: none; margin-top: 3px; }
+.cmp-row .i svg { color: var(--elm); }
+.cmp-head > div { font-weight: 700; font-size: 15px; color: var(--cyprus); align-items: center; }
+.cmp-head .i { background: var(--cyprus); color: var(--alabaster); }
+.cmp-head .c { background: #ece6d8; color: var(--cyprus); }
+.cmp-head .k { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.cmp-row .lbl { display: none; }
+.cmp-note { max-width: 980px; margin: 14px auto 0; font-size: 12.5px; color: var(--muted); text-align: center; }
+@media (max-width: 720px) {
+  .cmp-head { display: none; }
+  .cmp-row { grid-template-columns: 1fr 1fr; }
+  .cmp-row .k { grid-column: 1 / -1; padding-bottom: 4px; }
+  .cmp-row .i, .cmp-row .c { flex-direction: column; gap: 4px; padding-top: 10px; font-size: 13.5px; }
+  .cmp-row .lbl { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  .cmp-row .i .lbl { color: var(--elm); }
+  .cmp-row svg { display: none; }
+}
+
+/* Estimator */
+.est { background: var(--cyprus); color: var(--alabaster); }
+.est-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: center; }
+.est-copy { display: grid; gap: 18px; }
+.est-copy .eyebrow { color: var(--ecru); }
+.est-copy h2 { color: var(--alabaster); font-size: clamp(32px, 4.2vw, 50px); max-width: 14ch; }
+.est-copy h2 em.s { color: var(--almond); }
+.est-copy p { color: var(--on-dark-muted); max-width: 46ch; }
+.est-copy ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.est-copy li { display: flex; gap: 10px; color: var(--alabaster); font-size: 15px; }
+.est-copy li svg { width: 20px; height: 20px; color: var(--ecru); flex: none; }
+.calc { background: var(--alabaster); color: var(--ink); border-radius: 24px; padding: 28px; display: grid; gap: 18px; }
+.field { display: grid; gap: 8px; }
+.field-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 14px; font-weight: 600; color: var(--cyprus); }
+.field-top output { font-variant-numeric: tabular-nums; font-size: 16px; }
+.field small { font-size: 12px; color: var(--muted); font-weight: 400; }
+input[type=range] { -webkit-appearance: none; appearance: none; padding: 0; height: 6px; border-radius: 99px; background: linear-gradient(to right, var(--elm) var(--p, 50%), #ddd5c4 var(--p, 50%)); border: 0; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--card); border: 3px solid var(--elm); cursor: pointer; }
+input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--card); border: 3px solid var(--elm); cursor: pointer; }
+.calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.seg { display: flex; gap: 6px; flex-wrap: wrap; }
+.seg button { flex: 1; min-width: 52px; padding: 10px 6px; border-radius: var(--r-sm); border: 1.5px solid var(--line); background: var(--card); font: 600 14px var(--f-sans); color: var(--cyprus); cursor: pointer; }
+.seg button[aria-pressed="true"] { border-color: var(--elm); background: #e8f1ef; }
+.calc input[type=number] { background: var(--card); border: 1px solid var(--line); }
+.result { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-md); padding: 18px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 12px; }
+.result div { display: grid; gap: 2px; }
+.result span { font-size: 12px; color: var(--muted); }
+.result b { font-size: 18px; color: var(--cyprus); font-variant-numeric: tabular-nums; }
+.result .big b { font-size: 30px; letter-spacing: -0.02em; }
+.lvr-flag { font-size: 13px; padding: 10px 12px; border-radius: var(--r-sm); background: #f6eedb; color: #6d5523; }
+.lvr-flag.ok { background: #e8f1ef; color: var(--cyprus); }
+.calc .btn { justify-content: center; width: 100%; padding: 16px; font-size: 16px; }
+.calc-fine { font-size: 11.5px; color: var(--muted); line-height: 1.5; }
+@media (max-width: 900px) { .est-grid { grid-template-columns: 1fr; gap: 32px; } }
+@media (max-width: 520px) { .calc { padding: 20px; } .calc-row { grid-template-columns: 1fr; } .result { grid-template-columns: 1fr 1fr; } .result .big { grid-column: 1 / -1; } }
+
+/* Why compare */
+.why3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.why3 .reason h3 { font-size: 21px; }
+.mini-stats { margin-top: 14px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.mini-stats div { background: #ece6d8; border-radius: var(--r-md); padding: 16px 18px; }
+.mini-stats b { display: block; font-size: 28px; color: var(--cyprus); font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.mini-stats span { font-size: 13px; color: var(--muted); }
+@media (max-width: 900px) { .why3 { grid-template-columns: 1fr; } .mini-stats { grid-template-columns: 1fr 1fr; } }
+
+/* Process timeline */
+.process { background: #efeadf; }
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; position: relative; }
+.timeline::before { content: ""; position: absolute; top: 28px; left: 8%; right: 8%; height: 2px; background: repeating-linear-gradient(to right, var(--ecru) 0 8px, transparent 8px 14px); }
+.timeline li { position: relative; display: grid; gap: 10px; align-content: start; }
+.timeline .n { width: 56px; height: 56px; border-radius: 50%; background: var(--cyprus); color: var(--almond); display: grid; place-items: center; font: 600 20px var(--f-sans); box-shadow: 0 0 0 6px #efeadf; }
+.timeline .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px; display: grid; gap: 8px; height: 100%; }
+.timeline h3 { font-size: 19px; }
+.timeline p { font-size: 14px; color: var(--muted); }
+.timeline .time { justify-self: start; font-size: 12px; font-weight: 600; color: var(--elm); background: #e8f1ef; border-radius: 999px; padding: 4px 10px; }
+.after { margin-top: 14px; display: flex; gap: 14px; align-items: center; background: var(--cyprus); color: var(--alabaster); border-radius: var(--r-lg); padding: 18px 22px; }
+.after .ic { width: 44px; height: 44px; border-radius: 12px; background: rgba(197,176,133,.2); color: var(--ecru); display: grid; place-items: center; flex: none; }
+.after .ic svg { width: 22px; height: 22px; }
+.after b { color: var(--almond); }
+.after p { font-size: 14.5px; color: var(--on-dark-muted); }
+@media (max-width: 900px) { .timeline { grid-template-columns: 1fr 1fr; } .timeline::before { display: none; } }
+@media (max-width: 560px) { .timeline { grid-template-columns: 1fr; } .timeline li { grid-template-columns: 56px 1fr; gap: 14px; } }
+
+/* Learn strip */
+.learn { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.learn a { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; text-decoration: none; display: grid; grid-template-rows: auto 1fr; transition: border-color .15s; }
+.learn a:hover { border-color: var(--elm); }
+.learn .ph { aspect-ratio: 16 / 9; }
+.learn .ph .ph-icon { width: 40px; height: 40px; transform: translate(-50%, -50%); }
+.learn .body { padding: 18px 20px 20px; display: grid; gap: 6px; }
+.learn small { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--elm); }
+.learn b { font-size: 18px; color: var(--cyprus); line-height: 1.25; }
+.learn span { font-size: 13.5px; color: var(--muted); }
+@media (max-width: 900px) { .learn { grid-template-columns: 1fr; } .learn a { grid-template-columns: 140px 1fr; grid-template-rows: none; } .learn .ph { aspect-ratio: auto; } .learn .ph .ph-tag { display: none; } }
+
+.hf-hero .cta-row { justify-content: flex-start; margin-top: 28px; }
+.hf-hero .badge { justify-self: start; }
+.review-head .avatar { color: var(--alabaster); }
+.field { align-content: start; }
+.calc-row { align-items: start; }
+.timeline li { grid-template-rows: auto 1fr; }
+.timeline::before { left: 28px; right: calc(25% - 28px); }
+.est-grid > *, .explain-grid > *, .faq-split > * { min-width: 0; }
+
+.calc > *, .calc .field, .calc-row > * { min-width: 0; }
+input[type=range] { width: 100%; min-width: 0; }
+@media (max-width: 600px) { .hero-visual .ph-icon { display: none; } }
+
+/* Answer box (AEO) */
+.answer { display: grid; grid-template-columns: 0.85fr 1.15fr; background: var(--card); border: 1px solid var(--line); border-radius: 28px; overflow: hidden; max-width: 1040px; margin: 0 auto; }
+.answer-photo { min-height: 340px; }
+.answer-photo .ph-icon { transform: translate(-50%, -50%); }
+.answer-body { padding: 44px; display: grid; gap: 16px; align-content: center; border-left: 4px solid var(--ecru); }
+.answer-label { display: inline-flex; align-items: center; gap: 8px; justify-self: start; font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--elm); background: #e8f1ef; border-radius: 999px; padding: 6px 12px; }
+.answer-label svg { width: 15px; height: 15px; }
+.answer h2 { font-size: clamp(30px, 3.6vw, 44px); }
+.answer-lead { font-size: 19px; line-height: 1.5; color: var(--cyprus); font-weight: 500; }
+.answer-body p:not(.answer-lead) { color: var(--muted); font-size: 16.5px; }
+.answer .text-link { justify-self: start; margin-top: 4px; }
+@media (max-width: 860px) { .answer { grid-template-columns: 1fr; } .answer-photo { min-height: 200px; } .answer-body { border-left: 0; border-top: 4px solid var(--ecru); padding: 28px 22px; } }
+
+/* FAQ split */
+.faq-split { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: start; }
+.faq-side { display: grid; gap: 16px; position: sticky; top: 150px; }
+.faq-side h2 { font-size: clamp(32px, 4vw, 48px); }
+.ask { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 22px; display: grid; gap: 10px; }
+.ask b { color: var(--cyprus); font-size: 18px; }
+.ask p { color: var(--muted); font-size: 14.5px; }
+.ask .cta-row { justify-content: flex-start; margin-top: 6px; }
+@media (max-width: 900px) { .faq-split { grid-template-columns: 1fr; } .faq-side { position: static; } }
+
+/* ---- First Home Buyers page ---- */
+.hero-checks { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.hero-checks li { display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; font-weight: 500; color: var(--cyprus); }
+.hero-checks svg { width: 18px; height: 18px; color: var(--elm); flex: none; }
+
+/* 1. "Sounds like you?" - tick what applies, see what we'll focus on */
+.fit { background: var(--cyprus); }
+.fit-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 48px; align-items: start; }
+.fit-copy { display: grid; gap: 16px; position: sticky; top: 150px; }
+.fit-copy .eyebrow { color: var(--ecru); }
+.fit-copy h2 { color: var(--alabaster); font-size: clamp(32px, 4.2vw, 50px); max-width: 12ch; }
+.fit-copy h2 em.s { color: var(--almond); }
+.fit-copy p { color: var(--on-dark-muted); max-width: 40ch; }
+.fit-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.fit-opt { width: 100%; display: grid; grid-template-columns: 44px 1fr 28px; gap: 14px; align-items: center; text-align: left; background: rgba(245,242,235,.06); border: 1.5px solid rgba(245,242,235,.14); border-radius: var(--r-md); padding: 14px 16px; color: var(--alabaster); font: 500 16px/1.4 var(--f-sans); cursor: pointer; transition: background .15s, border-color .15s; }
+.fit-opt:hover { border-color: rgba(197,176,133,.6); }
+.fit-opt .ic { width: 44px; height: 44px; border-radius: 12px; background: rgba(197,176,133,.18); color: var(--ecru); display: grid; place-items: center; }
+.fit-opt .ic svg { width: 22px; height: 22px; }
+.fit-opt .box { width: 26px; height: 26px; border-radius: 8px; border: 1.5px solid rgba(245,242,235,.4); display: grid; place-items: center; }
+.fit-opt .box svg { width: 16px; height: 16px; opacity: 0; color: var(--cyprus); }
+.fit-opt[aria-pressed="true"] { background: var(--alabaster); border-color: var(--alabaster); color: var(--cyprus); }
+.fit-opt[aria-pressed="true"] .ic { background: #e8f1ef; color: var(--elm); }
+.fit-opt[aria-pressed="true"] .box { background: var(--almond); border-color: var(--almond); }
+.fit-opt[aria-pressed="true"] .box svg { opacity: 1; }
+.fit-opt small { display: block; font-size: 13.5px; color: var(--elm); margin-top: 4px; font-weight: 400; }
+.fit-opt:not([aria-pressed="true"]) small { display: none; }
+.fit-sum { margin-top: 14px; border: 1px dashed rgba(197,176,133,.5); border-radius: var(--r-md); padding: 16px 18px; display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; justify-content: space-between; color: var(--on-dark-muted); font-size: 14.5px; }
+.fit-sum b { color: var(--almond); }
+@media (max-width: 900px) { .fit-grid { grid-template-columns: 1fr; gap: 28px; } .fit-copy { position: static; } }
+
+/* 2. How much do you need - deposit featured, other costs as a checklist of cards */
+.costs { display: grid; grid-template-columns: 1fr 1.6fr; gap: 14px; }
+.cost-feature { background: var(--cyprus); color: var(--alabaster); border-radius: var(--r-lg); padding: 28px; display: grid; gap: 14px; align-content: space-between; position: relative; overflow: hidden; }
+.cost-feature::after { content: ""; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; border-radius: 50%; border: 40px solid rgba(197,176,133,.12); }
+.cost-feature .tag2 { justify-self: start; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--cyprus); background: var(--almond); border-radius: 999px; padding: 5px 10px; }
+.cost-feature h3 { color: var(--alabaster); font-size: 30px; }
+.cost-feature .big { font-size: clamp(54px, 6vw, 76px); font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: var(--almond); }
+.cost-feature p { color: var(--on-dark-muted); max-width: 34ch; position: relative; z-index: 1; }
+.cost-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.cost { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px; display: grid; grid-template-columns: 42px 1fr; gap: 6px 14px; align-content: start; }
+.cost .ic { grid-row: span 3; width: 42px; height: 42px; border-radius: 12px; background: #e8f1ef; color: var(--elm); display: grid; place-items: center; }
+.cost .ic svg { width: 21px; height: 21px; }
+.cost h3 { font-size: 18px; }
+.cost p { font-size: 14px; color: var(--muted); }
+.cost .when { justify-self: start; font-size: 11.5px; font-weight: 600; color: #6d5523; background: #f6eedb; border-radius: 6px; padding: 3px 8px; margin-top: 4px; }
+.costs-foot { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: center; align-items: center; }
+.costs-foot p { font-size: 14px; color: var(--muted); }
+@media (max-width: 960px) { .costs { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .cost-list { grid-template-columns: 1fr; } }
+
+/* 3. Grants and schemes - cards with a clear "works with Islamic finance?" verdict */
+.schemes-sec { background: #efeadf; }
+.legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin: -24px 0 28px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.schemes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.scheme { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); display: grid; grid-template-rows: auto 1fr auto; overflow: hidden; }
+.scheme-top { padding: 22px 22px 0; display: grid; gap: 10px; }
+.scheme .who { display: flex; gap: 8px; flex-wrap: wrap; }
+.scheme .who span { font-size: 11.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; }
+.scheme h3 { font-size: 22px; font-weight: 700; }
+.scheme h3 small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); letter-spacing: 0; margin-top: 4px; }
+.scheme-body { padding: 10px 22px 20px; color: var(--muted); font-size: 14.5px; }
+.verdict { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: start; padding: 16px 22px; border-top: 1px solid var(--line); font-size: 14px; color: var(--cyprus); }
+.verdict b { font-size: 13px; }
+.verdict p { grid-column: 2; color: var(--muted); font-size: 13.5px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.pill svg { width: 13px; height: 13px; }
+.pill.yes { background: #e2f0ec; color: var(--elm); }
+.pill.check { background: #f6eedb; color: #6d5523; }
+.pill.tbc { background: #eceae6; color: #4d5a57; }
+.verdict.yes { background: #f4f9f7; }
+.verdict.check { background: #fcf8ef; }
+.schemes-note { margin-top: 16px; text-align: center; font-size: 12.5px; color: var(--muted); }
+@media (max-width: 760px) { .schemes { grid-template-columns: 1fr; } .verdict { grid-template-columns: 1fr; } .verdict p { grid-column: 1; } }
+
+/* Path to the keys: 5 steps */
+.timeline.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.timeline.five::before { right: calc(20% - 28px); }
+@media (max-width: 1100px) { .timeline.five { grid-template-columns: repeat(3, minmax(0, 1fr)); } .timeline.five::before { display: none; } }
+@media (max-width: 900px) { .timeline.five { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .timeline.five { grid-template-columns: 1fr; } }
+
+/* Guide lead magnet */
+.guide-card { display: grid; grid-template-columns: 0.7fr 1.3fr; gap: 0; background: var(--card); border-radius: 28px; overflow: hidden; max-width: 1040px; margin: 0 auto; }
+.guide-cover { background: linear-gradient(160deg, #e9e2d2, #d9cfb9); display: grid; place-items: center; padding: 36px; }
+.cover { width: min(220px, 100%); aspect-ratio: 3 / 4; border-radius: 6px 14px 14px 6px; background: var(--cyprus); box-shadow: 0 24px 40px rgba(1,10,9,.25), inset 8px 0 0 rgba(0,0,0,.18); padding: 22px 18px; display: grid; align-content: space-between; transform: rotate(-4deg); }
+.cover img { width: 76px; }
+.cover b { color: var(--alabaster); font-size: 19px; line-height: 1.15; letter-spacing: -0.02em; }
+.cover b em { font-family: var(--f-serif); font-weight: 400; color: var(--almond); font-size: 1.1em; }
+.cover span { color: var(--ecru); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+.guide-body { padding: 40px; display: grid; gap: 14px; }
+.guide-body h2 { font-size: clamp(28px, 3.2vw, 38px); }
+.guide-body > p { color: var(--muted); }
+.ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ticks li { display: flex; gap: 10px; font-size: 15px; color: var(--cyprus); }
+.ticks svg { width: 20px; height: 20px; color: var(--elm); flex: none; }
+.guide-form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; margin-top: 6px; align-items: end; }
+.guide-form label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; color: var(--cyprus); min-width: 0; }
+.guide-form input { border: 1px solid var(--line); background: var(--alabaster); }
+.guide-form .btn { padding: 14px 18px; }
+.guide-done { grid-column: 1 / -1; font-size: 14px; color: var(--elm); }
+.guide-sec { background: var(--cyprus); }
+@media (max-width: 860px) { .guide-card { grid-template-columns: 1fr; } .guide-cover { padding: 28px; } .cover { width: 160px; } .guide-body { padding: 26px 22px; } .guide-form { grid-template-columns: 1fr; } .guide-form .btn { justify-content: center; } }
+
+.timeline .card { align-content: start; }
+.verdict .pill { justify-self: start; }
+
+/* 4. Keep exploring - light link rows, no buttons */
+.explore-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+.explore-head h2 { font-size: clamp(28px, 3.4vw, 40px); }
+.explore { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.explore a { display: grid; grid-template-rows: auto auto 1fr auto; gap: 8px; padding: 22px 22px 22px 0; text-decoration: none; color: inherit; border-bottom: 1px solid var(--line); position: relative; }
+.explore a + a { padding-left: 22px; border-left: 1px solid var(--line); }
+.explore .ic { width: 40px; height: 40px; border-radius: 12px; background: #e8f1ef; color: var(--elm); display: grid; place-items: center; transition: background .15s, color .15s; }
+.explore .ic svg { width: 20px; height: 20px; }
+.explore b { font-size: 18px; color: var(--cyprus); }
+.explore p { font-size: 14px; color: var(--muted); }
+.explore .go { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--elm); }
+.explore .go svg { width: 15px; height: 15px; transition: transform .15s; }
+.explore a:hover .ic { background: var(--cyprus); color: var(--almond); }
+.explore a:hover .go svg { transform: translateX(4px); }
+@media (max-width: 960px) { .explore { grid-template-columns: 1fr 1fr; } .explore a:nth-child(3) { padding-left: 0; border-left: 0; } }
+@media (max-width: 560px) { .explore { grid-template-columns: 1fr; } .explore a, .explore a + a { padding: 18px 0; border-left: 0; grid-template-columns: 40px 1fr 20px; grid-template-rows: auto auto; gap: 2px 14px; align-items: center; } .explore .ic { grid-row: span 2; } .explore p { grid-column: 2; } .explore .go { grid-column: 3; grid-row: 1 / 3; font-size: 0; } }
+</style>
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 7h3l2-2.5h6L17 7h3v12H4z M12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5V20h-6v-5h-6v5H3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4h-2.5M3 16h2.5m3 0h7M5.5 16a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zm10 0a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zM3.5 12h17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4.5l3.5 3.5V16h-8M5 18.5a1.5 1.5 0 1 0 0-.01M16.5 18.5a1.5 1.5 0 1 0 0-.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 20h18M5 20V10l7-5 7 5v10M9 20v-5h6v5M5 10h14M12 5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="0"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><path d="M3 8h18v11H3zM8 8V5h8v3M3 13h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><path d="M14.5 4a5.5 5.5 0 0 0-5.2 7.3L3 17.6V21h3.4l.6-.6V19h1.5v-1.5H10l1.2-1.2A5.5 5.5 0 1 0 14.5 4zm1.5 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6zM8.5 12l2.5 2.5 4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7h15v12H4zM4 7V5h12v2M15 12.5h4v3h-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M12 4a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM5 20a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pie" viewBox="0 0 24 24"><path d="M12 3v9h9a9 9 0 1 1-9-9zM15 3.5A9 9 0 0 1 20.5 9H15z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M3 20h5v-5h5v-5h5V5h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M9 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5.5M18 14a5.5 5.5 0 0 1 3 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 2h13v-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm2.5 7v8h2.6v-8zm1.3-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM11 10v8h2.6v-4.3c0-1.2.6-1.8 1.5-1.8s1.4.6 1.4 1.8V18H19v-4.9c0-2.4-1.3-3.3-3-3.3-1.2 0-2 .6-2.4 1.2V10z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.5 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5zm0 1.7a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.9.8.8-2.8-.2-.3A7.7 7.7 0 0 1 12 4.2zm-3.2 3.9c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.3 2.5 1 3 .8 3.5.7.6 0 1.7-.7 2-1.4.2-.7.2-1.3.1-1.4l-.5-.3-1.8-.9c-.3-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-2c-.2-.5-.4-.4-.6-.4z" fill="currentColor"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M6 12h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="topbar"><a href="#"><span class="live"><i></i>Live</span>Every Wednesday on Facebook<span class="tb-more">: bring your Islamic finance questions</span> <span class="go">Join us →</span></a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Sira Finance home"><img src="assets/sira-logo-dark.png" alt="Sira Finance"></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="option-a.html#mission">About</a>
+      <a href="#" aria-current="page">Home Finance</a>
+      <a href="#finance">Car &amp; Asset Finance</a>
+      <a href="#finance">Commercial Finance</a>
+      <a href="#why">Why Sira</a>
+      <a href="#">Tools</a>
+      <a href="#faq">Resources</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#book">Book a call</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hf-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="option-a.html">Home</a><span aria-hidden="true">/</span><a href="islamic-home-finance.html">Islamic Home Finance</a><span aria-hidden="true">/</span><span>First Home Buyers</span></nav>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><span class="stars">★★★★★</span> 5.0 from [#] Google reviews</span>
+        <h1>Islamic finance for <em class="s">first home buyers</em></h1>
+        <p class="hero-lede">Buying your first home is a big step. We help you work out your deposit, use the grants you're entitled to, and find the Shariah-compliant funder that suits you.</p>
+        <ul class="hero-checks">
+          <li><svg><use href="#i-check"/></svg>Deposit and costs worked out upfront</li>
+          <li><svg><use href="#i-check"/></svg>Grants and schemes checked for you</li>
+          <li><svg><use href="#i-check"/></svg>Multiple Islamic funders compared</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#book">Start my first home pre-assessment <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#guide">Get the First Home Buyer Guide</a>
+        </div>
+        <div class="reviewed"><img src="assets/team-muneer.jpg" alt=""><span>Reviewed by <b>Muneer [#]</b>, Credit Representative [#] · Updated [#] 2026</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="ph light"><svg class="ph-icon"><use href="#i-key"/></svg><div class="ph-tag"><svg><use href="#i-cam"/></svg>Photo: first home buyers holding their new keys outside an Australian home (own shoot, not stock)</div></div>
+        <div class="float f1"><span class="ic"><svg><use href="#i-flag"/></svg></span><span><b>[#] first home buyers</b>helped into a halal home</span></div>
+        <div class="float f2"><span class="ic"><svg><use href="#i-wallet"/></svg></span><span><b>No upfront broker fee</b>for standard home finance</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="jump" aria-label="On this page">
+  <div class="wrap">
+    <a href="#answer">Can I get it?</a>
+    <a href="#fit">Is this you?</a>
+    <a href="#costs">How much you need</a>
+    <a href="#schemes">Grants and schemes</a>
+    <a href="#path">Your path to the keys</a>
+    <a href="#guide">The guide</a>
+    <a href="#faq">FAQs</a>
+  </div>
+</nav>
+
+<!-- AEO answer box -->
+<section id="answer">
+  <div class="wrap">
+    <div class="answer">
+      <div class="answer-photo ph"><svg class="ph-icon"><use href="#i-home"/></svg><div class="ph-tag"><svg><use href="#i-cam"/></svg>Photo: young couple outside a new Australian townhouse</div></div>
+      <div class="answer-body">
+        <span class="answer-label"><svg><use href="#i-chat"/></svg>Quick answer</span>
+        <h2>Can first home buyers get <em class="s">Islamic home finance?</em></h2>
+        <p class="answer-lead">Yes. First home buyers in Australia can buy with Shariah-compliant home finance from specialist Islamic funders.</p>
+        <p>You'll usually need a deposit of [#]% plus upfront costs such as stamp duty, and you may still qualify for state grants and stamp duty concessions. A broker compares the funders available to you.</p>
+        <a class="text-link" href="#costs">See what you'll need <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 1. REVISED: "This page is for you if you're..." becomes a tick-what-applies selector. Each tick shows what we'll do and carries into the form -->
+<section class="fit" id="fit">
+  <div class="wrap fit-grid">
+    <div class="fit-copy">
+      <span class="eyebrow">Is this you?</span>
+      <h2>This page is for you <em class="s">if you're...</em></h2>
+      <p>Tick everything that applies. We'll show you what we'd focus on, and your broker will see it before your call.</p>
+    </div>
+    <div>
+      <ul class="fit-list">
+        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Renting"><span class="ic"><svg><use href="#i-home"/></svg></span><span>Renting and ready to buy your first home<small>We'll compare your rent to a realistic repayment and set a target date.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
+        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Saving a deposit"><span class="ic"><svg><use href="#i-wallet"/></svg></span><span>Saving for a deposit and want to know your target<small>We'll set your deposit target, including costs, and a plan to reach it.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
+        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Buying with partner/family"><span class="ic"><svg><use href="#i-users"/></svg></span><span>Buying with a partner or family member<small>We'll explain joint ownership and how each income is assessed.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
+        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="House-and-land / new build"><span class="ic"><svg><use href="#i-build"/></svg></span><span>Looking at a house-and-land package or new build<small>We'll check construction finance and the First Home Owner Grant.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
+        <li><button type="button" class="fit-opt" aria-pressed="false" data-fit="Self-employed / variable income"><span class="ic"><svg><use href="#i-brief"/></svg></span><span>Self-employed or on variable income<small>We'll match you with funders that suit how you're paid.</small></span><span class="box"><svg><use href="#i-check"/></svg></span></button></li>
+      </ul>
+      <div class="fit-sum"><span id="fitSum">Nothing ticked yet.</span><a class="btn btn-almond" href="#book">Book a call <svg><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. REVISED: "How much do you need?" table becomes a featured deposit card plus cost cards with when-you-pay tags -->
+<section id="costs">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Know your numbers</span>
+      <h2>How much do you <em class="s">need?</em></h2>
+      <p>Your deposit is only part of it. Plan for these upfront costs too.</p>
+    </div>
+    <div class="costs">
+      <div class="cost-feature">
+        <span class="tag2">The big one</span>
+        <div><div class="big">[#]%</div><h3>Deposit</h3></div>
+        <p>Most Islamic funders ask for [#]% of the purchase price. Government schemes may let you buy with less - see below.</p>
+      </div>
+      <div class="cost-list">
+        <div class="cost"><span class="ic"><svg><use href="#i-scale"/></svg></span><h3>Stamp duty</h3><p>Set by your state or territory. Many offer first home buyer concessions or exemptions under a price threshold.</p><span class="when">At settlement</span></div>
+        <div class="cost"><span class="ic"><svg><use href="#i-doc"/></svg></span><h3>Funder fees</h3><p>Application, valuation and settlement fees - [#] typical range.</p><span class="when">Approval to settlement</span></div>
+        <div class="cost"><span class="ic"><svg><use href="#i-book"/></svg></span><h3>Conveyancing</h3><p>Legal work on the contract and settlement.</p><span class="when">From contract</span></div>
+        <div class="cost"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Inspections</h3><p>Building and pest inspections before you commit.</p><span class="when">Before you sign</span></div>
+        <div class="cost" style="grid-column:1/-1"><span class="ic"><svg><use href="#i-truck"/></svg></span><h3>Moving and setup</h3><p>Removalists, connections and insurance from settlement day.</p><span class="when">Settlement day</span></div>
+      </div>
+    </div>
+    <div class="costs-foot">
+      <p>Not sure of your total? We'll work it out with you.</p>
+      <a class="btn btn-primary" href="#guide">Get the deposit and costs planner <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. REVISED: schemes table becomes cards. Each shows who runs it, what it does, and a clear verdict on Islamic finance -->
+<section class="schemes-sec" id="schemes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Grants and schemes</span>
+      <h2>First home buyer <em class="s">grants and schemes</em> you may be able to use</h2>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><span class="pill yes"><svg><use href="#i-check"/></svg>Any funder</span> not tied to your funder</span>
+      <span><span class="pill check"><svg><use href="#i-flag"/></svg>Check funder</span> depends on your funder</span>
+    </div>
+    <div class="schemes">
+      <article class="scheme">
+        <div class="scheme-top"><div class="who"><span>Federal</span><span>Housing Australia</span></div><h3>5% Deposit Scheme<small>Formerly the First Home Guarantee</small></h3></div>
+        <p class="scheme-body">Buy with a deposit from 5% without paying lenders mortgage insurance. No income caps; property price caps apply.</p>
+        <div class="verdict check"><span class="pill check"><svg><use href="#i-flag"/></svg>Check funder</span><p>Only available through Housing Australia's participating lenders. We'll tell you whether an Islamic funder on our panel takes part.</p></div>
+      </article>
+      <article class="scheme">
+        <div class="scheme-top"><div class="who"><span>State or territory</span></div><h3>First Home Owner Grant</h3></div>
+        <p class="scheme-body">A one-off state or territory grant, usually for newly built homes. Amounts and price limits vary by state.</p>
+        <div class="verdict check"><span class="pill check"><svg><use href="#i-flag"/></svg>Check funder</span><p>[#] Confirm it can be used with the funders on our panel.</p></div>
+      </article>
+      <article class="scheme">
+        <div class="scheme-top"><div class="who"><span>State or territory</span></div><h3>Stamp duty concessions</h3></div>
+        <p class="scheme-body">Reduced or no stamp duty for first home buyers under a price threshold. Set by each state.</p>
+        <div class="verdict yes"><span class="pill yes"><svg><use href="#i-check"/></svg>Any funder</span><p>Not tied to your funder.</p></div>
+      </article>
+      <article class="scheme">
+        <div class="scheme-top"><div class="who"><span>Federal</span><span>ATO</span></div><h3>First Home Super Saver Scheme</h3></div>
+        <p class="scheme-body">Save part of your deposit through voluntary super contributions.</p>
+        <div class="verdict yes"><span class="pill yes"><svg><use href="#i-check"/></svg>Any funder</span><p>Not tied to your funder. Speak to your accountant or a financial adviser before using it.</p></div>
+      </article>
+    </div>
+    <p class="schemes-note">Eligibility, caps and amounts change. We check the current rules for your state before you apply.</p>
+    <div class="cta-row"><a class="btn btn-primary" href="#book">Check what I'm eligible for <svg><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Process</span>
+      <h2>Your path to <em class="s">the keys</em></h2>
+    </div>
+    <ol class="timeline five">
+      <li><span class="n">1</span><div class="card"><h3>Know your numbers</h3><p>A 2-minute pre-assessment, then a call to work out your deposit, costs and borrowing power.</p></div></li>
+      <li><span class="n">2</span><div class="card"><h3>Get pre-approved</h3><p>A single pre-approval with the right Islamic funder, so you know your budget before you inspect.</p></div></li>
+      <li><span class="n">3</span><div class="card"><h3>Find your home</h3><p>[#] Shop with confidence. We review the contract details with you before you commit.</p></div></li>
+      <li><span class="n">4</span><div class="card"><h3>Formal approval to settlement</h3><p>[#] We manage approval, valuation and settlement with your agent and conveyancer.</p></div></li>
+      <li><span class="n">5</span><div class="card"><h3>Move in, then review</h3><p>After settlement, we review your finance as your goals change.</p></div></li>
+    </ol>
+    <div class="cta-row"><a class="btn btn-primary" href="#book">Start my first home pre-assessment <svg><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<section class="guide-sec" id="guide">
+  <div class="wrap">
+    <div class="guide-card">
+      <div class="guide-cover"><div class="cover"><img src="assets/sira-logo-light.png" alt=""><b>The First Home Buyer <em>Islamic Finance</em> Guide</b><span>Sira Finance · 2026</span></div></div>
+      <div class="guide-body">
+        <h2>The First Home Buyer Islamic Finance Guide</h2>
+        <p>Everything you need to buy your first home the halal way, in one guide.</p>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>How much deposit you need, and how to get there sooner</li>
+          <li><svg><use href="#i-check"/></svg>The grants and schemes you may be entitled to</li>
+          <li><svg><use href="#i-check"/></svg>A step-by-step checklist from renting to settlement</li>
+        </ul>
+        <form class="guide-form" id="guideForm" novalidate>
+          <label for="g-name">Name<input id="g-name" autocomplete="name" placeholder="Your name" required></label>
+          <label for="g-email">Email<input id="g-email" type="email" autocomplete="email" placeholder="you@email.com" required></label>
+          <button class="btn btn-primary" type="submit">Send me the guide <svg><use href="#i-arrow"/></svg></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Why Sira</span>
+      <h2>Why first home buyers <em class="s">choose Sira</em></h2>
+    </div>
+    <div class="why3">
+      <div class="reason"><span class="ic"><svg><use href="#i-chat"/></svg></span><h3>Explained in plain English</h3><p>No jargon. We walk you through every number and every document before you sign.</p></div>
+      <div class="reason"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Grants checked for you</h3><p>We check which grants and concessions you qualify for, so you don't leave money on the table.</p></div>
+      <div class="reason"><span class="ic"><svg><use href="#i-trend"/></svg></span><h3>Set up for what's next</h3><p>We structure your first home so your next property is possible.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn btn-primary" href="#book">Book a call <svg><use href="#i-arrow"/></svg></a><a class="btn btn-ghost" href="#">Why use a broker?</a></div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="reviews-top">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>From renting to <em class="s">their own keys</em></h2>
+        <p>Real Google reviews from first home buyers, word for word.</p>
+      </div>
+      <div class="g-score"><b>5.0</b><div><span class="stars">★★★★★</span><span>[#] Google reviews</span></div></div>
+    </div>
+    <div class="slider">
+      <div class="track" id="track" tabindex="0" aria-label="Client reviews"></div>
+      <div class="slider-ctrl">
+        <button type="button" id="prev" aria-label="Previous reviews"><svg><use href="#i-left"/></svg></button>
+        <span class="count" id="count">1 / 6</span>
+        <button type="button" id="next" aria-label="Next reviews"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq-split">
+    <div class="faq-side">
+      <span class="eyebrow">FAQ</span>
+      <h2>First home buyer <em class="s">FAQs</em></h2>
+      <div class="ask"><b>Still have a question?</b><p>Ask us anything about Islamic finance. Our team will get back to you within [#] business hours.</p><div class="cta-row"><a class="btn btn-primary" href="https://wa.me/61424399396"><svg><use href="#i-wa"/></svg>WhatsApp us</a><a class="btn btn-ghost" href="#book">Book a call</a></div></div>
+    </div>
+    <div class="faq-list" style="margin:0">
+      <details open><summary>How much deposit do I need for Islamic home finance?<svg><use href="#i-plus"/></svg></summary><p>Most Islamic funders ask for [#]% of the purchase price, plus upfront costs like stamp duty. Your pre-assessment tells you exactly what you need for the home you want.</p></details>
+      <details><summary>Can I use the 5% Deposit Scheme with Islamic finance?<svg><use href="#i-plus"/></svg></summary><p>Only through Housing Australia's participating lenders. We'll tell you whether an Islamic funder on our panel takes part.</p></details>
+      <details><summary>Can I get the First Home Owner Grant with Islamic finance?<svg><use href="#i-plus"/></svg></summary><p>[#] Answer to be confirmed.</p></details>
+      <details><summary>Can I buy my first home with my partner or a family member?<svg><use href="#i-plus"/></svg></summary><p>[#] Answer to be confirmed.</p></details>
+      <details><summary>Can I get Islamic home finance if I'm self-employed?<svg><use href="#i-plus"/></svg></summary><p>Yes, often. Funders look at things differently, which is where comparing helps.</p></details>
+      <details><summary>How long does pre-approval take?<svg><use href="#i-plus"/></svg></summary><p>[#] Typical timeframe.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 4. REVISED: related pages as a light "keep exploring" row of text links, no buttons, no dark band -->
+<section id="explore" style="padding-top:0">
+  <div class="wrap">
+    <div class="explore-head"><h2>Keep <em class="s">exploring</em></h2></div>
+    <nav class="explore" aria-label="Related pages">
+      <a href="islamic-home-finance.html"><span class="ic"><svg><use href="#i-home"/></svg></span><b>Islamic Home Finance</b><p>See every way we can help you buy, build or invest.</p><span class="go">Explore home finance <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#"><span class="ic"><svg><use href="#i-build"/></svg></span><b>Construction and Land</b><p>Buying a house-and-land package or building your first home.</p><span class="go">Finance my build <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#"><span class="ic"><svg><use href="#i-trend"/></svg></span><b>Investment Property</b><p>Thinking about property two? Plan for it from day one.</p><span class="go">Plan my investment <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#"><span class="ic"><svg><use href="#i-pie"/></svg></span><b>Calculators</b><p>Estimate your repayments and borrowing power.</p><span class="go">Run my numbers <svg><use href="#i-arrow"/></svg></span></a>
+    </nav>
+  </div>
+</section>
+
+<section class="final" id="book">
+  <div class="wrap">
+    <div class="final-card">
+      <div class="final-copy">
+        <h2>Ready to buy your first home <em class="s">the halal way?</em></h2>
+        <p>Two minutes to see where you stand, what you can afford and which funders fit - then talk to a broker who's on your side.</p>
+        <form id="leadForm" novalidate>
+          <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" placeholder="Your name" required></label>
+          <label for="f-mobile">Mobile<input id="f-mobile" name="mobile" type="tel" autocomplete="tel" placeholder="04XX XXX XXX" required></label>
+          <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required></label>
+          <label for="f-state">State<select id="f-state" name="state"><option value="">Select your state</option><option>NSW</option><option>VIC</option><option>QLD</option><option>WA</option><option>SA</option><option>TAS</option><option>ACT</option><option>NT</option></select></label>
+          <input type="hidden" id="f-fit" name="situation">
+          <p class="full form-note" id="fitNote" style="text-align:left;display:none"></p>
+          <div class="full"><button class="btn btn-almond" type="submit">Continue <svg><use href="#i-arrow"/></svg></button></div>
+          <p class="form-note">No obligation. [Confirm: no credit check at this step]</p>
+        </form>
+      </div>
+      <div class="final-visual">
+        <div class="ph"><svg class="ph-icon"><use href="#i-key"/></svg><div class="ph-tag" style="top:14px;bottom:auto;color:var(--cyprus)"><svg><use href="#i-cam"/></svg>Photo: a Sira first home buyer family at their new home (own shoot, replaces the iStock image)</div></div>
+        <div class="quote"><b>"He was upfront, transparent, and genuinely seemed to care."</b><span>Alaa Hafda, Google review</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/sira-logo-light.png" alt="Sira Finance">
+        <p>The smarter path to Islamic finance in Australia.</p>
+        <form class="news" onsubmit="event.preventDefault()"><input id="f-news" type="email" placeholder="Email for our newsletter" aria-label="Email for our newsletter"><button class="btn" type="submit">Subscribe</button></form>
+      </div>
+      <div><h4>Home finance</h4><ul><li><a href="#">First Home Buyers</a></li><li><a href="#">Next Home and Upgraders</a></li><li><a href="#">Investment Property</a></li><li><a href="#">Refinance and Switch</a></li><li><a href="#">Equity and Debt Consolidation</a></li><li><a href="#">Construction and Land</a></li></ul></div>
+      <div><h4>Links</h4><ul><li><a href="#">Credit Guide</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms and Conditions</a></li><li><a href="#">Compliments and Concerns</a></li><li><a href="#">Calculators</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>info@sirafinance.com.au</li><li>+61 424 399 396</li><li><a href="https://wa.me/61424399396">WhatsApp us</a></li><li><a href="#">Instagram</a> · <a href="#">Facebook</a></li><li><a href="#">LinkedIn</a> · <a href="#">TikTok</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <div><b>Disclosure</b><br>Sira Pty Ltd ABN 51 692 867 628 (Credit Representative Number 575591) and [#] name (Credit Representative Number 575590) are credit representatives of Purple Circle Financial Services Pty Ltd ABN 21 611 305 170, Australian Credit Licence 486112.</div>
+      <div><b>General information</b><br>The information on this website is general in nature and does not take into account your objectives, financial situation or needs. All finance is subject to the funder's eligibility and approval criteria. Repayment estimates are illustrations only and are not a quote or comparison rate.</div>
+      <div>© 2026 Sira Finance. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/61424399396" aria-label="WhatsApp us"><svg><use href="#i-wa"/></svg><span>WhatsApp us</span></a>
+<div class="mbar"><a class="mb-start" href="#book">Start pre-assessment</a><a class="mb-wa" href="https://wa.me/61424399396"><svg><use href="#i-wa"/></svg>WhatsApp us</a></div>
+
+<script>
+(function () {
+  var menuBtn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function () { var o = links.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); });
+  links.addEventListener('click', function (e) { if (e.target.tagName === 'A') { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); } });
+
+  var jl = document.querySelectorAll('.jump a');
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) jl.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); }); }, { rootMargin: '-45% 0px -50% 0px' });
+  jl.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
+
+  // Is this you? Tick what applies; carried into the form for the broker
+  var opts = document.querySelectorAll('.fit-opt'), sum = document.getElementById('fitSum'), note = document.getElementById('fitNote');
+  function upd() {
+    var on = [].filter.call(opts, function (o) { return o.getAttribute('aria-pressed') === 'true'; }).map(function (o) { return o.dataset.fit; });
+    sum.innerHTML = on.length ? 'You ticked <b>' + on.length + '</b>. Your broker will see this before your call.' : 'Nothing ticked yet.';
+    document.getElementById('f-fit').value = on.join(', ');
+    note.style.display = on.length ? 'block' : 'none';
+    note.textContent = 'Your situation: ' + on.join(', ');
+  }
+  opts.forEach(function (o) { o.addEventListener('click', function () { o.setAttribute('aria-pressed', o.getAttribute('aria-pressed') !== 'true'); upd(); }); });
+
+  var reviews = [{ n: 'Alaa Hafda', w: '2 months ago', t: "I had a really positive experience working with Muneer. As someone who isn't an expert in lending and mortgages, I appreciated how patient he was in explaining everything and helping me understand my options. He was upfront, transparent, and genuinely seemed to care about helping me make the right financial decision rather than pushing me into something I wasn't ready for. I left the process feeling informed and supported, and I look forward to reconnecting with him in the future." }];
+  for (var i = 2; i <= 6; i++) reviews.push({ n: '[#] Reviewer name', w: 'First home buyer', t: '[#] Google review from a first home buyer, copied word for word.', ph: true });
+  var track = document.getElementById('track');
+  track.innerHTML = reviews.map(function (r) {
+    return '<article class="review"><div class="review-head"><span class="avatar">' + (r.ph ? '?' : r.n[0]) + '</span><div><b>' + r.n + '</b><span>' + r.w + '</span></div></div>' +
+      '<span class="stars" aria-label="5 stars">★★★★★</span><p>' + r.t + '</p>' + (r.ph ? '<span class="tag">Placeholder</span>' : '') + '</article>';
+  }).join('');
+  var cards = track.children, idx = 0, count = document.getElementById('count');
+  function perView() { return Math.max(1, Math.round(track.clientWidth / cards[0].getBoundingClientRect().width)); }
+  function go(i) { var max = cards.length - perView(); idx = i > max ? 0 : i < 0 ? max : i; track.scrollTo({ left: cards[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' }); }
+  track.addEventListener('scroll', function () { var w = cards[0].getBoundingClientRect().width + 14; idx = Math.round(track.scrollLeft / w); count.textContent = (idx + 1) + ' / ' + cards.length; });
+  document.getElementById('next').addEventListener('click', function () { go(idx + 1); });
+  document.getElementById('prev').addEventListener('click', function () { go(idx - 1); });
+
+  function demo(id, ok, bad, cls) {
+    document.getElementById(id).addEventListener('submit', function (e) {
+      e.preventDefault(); var f = e.target, old = f.querySelector('.' + cls); if (old) old.remove();
+      var m = document.createElement('p'); m.className = cls; m.textContent = f.checkValidity() ? ok : bad; f.appendChild(m);
+    });
+  }
+  demo('guideForm', 'Thanks. On the live site the guide is emailed and the lead lands in the CRM.', 'Please add your name and email.', 'guide-done');
+  demo('leadForm', 'Thanks. On the live site this continues to step 2 and lands in the CRM with your situation attached.', 'Please add your name, mobile and email to continue.', 'form-done');
+})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.sirafinance.com.au/"},{"@type":"ListItem","position":2,"name":"Islamic Home Finance","item":"https://www.sirafinance.com.au/islamic-home-finance/"},{"@type":"ListItem","position":3,"name":"First Home Buyers","item":"https://www.sirafinance.com.au/islamic-home-finance/first-home-buyers/"}]},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Can first home buyers get Islamic home finance?","acceptedAnswer":{"@type":"Answer","text":"Yes. First home buyers in Australia can buy with Shariah-compliant home finance from specialist Islamic funders."}},
+  {"@type":"Question","name":"Can I use the 5% Deposit Scheme with Islamic finance?","acceptedAnswer":{"@type":"Answer","text":"Only through Housing Australia's participating lenders. We'll tell you whether an Islamic funder on our panel takes part."}}
+ ]}
+]}
+</script>
+</body>
+</html>

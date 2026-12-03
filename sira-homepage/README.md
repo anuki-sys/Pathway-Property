@@ -28,3 +28,14 @@ An alternative design for the Islamic Home Finance category page, using Option A
 - The process has 4 steps with timings to match the homepage (no "Free consultation"), plus an after-settlement band.
 - Home-finance reviews slider, a "Learn before you decide" strip (guides and Money Smart Muslims), a split FAQ with a WhatsApp card, and a final form with the goal pre-filled.
 - BreadcrumbList and FAQPage schema.
+
+## First Home Buyers page (`first-home-buyers.html`)
+
+An alternative design for the First Home Buyers page, with four redesigned sections:
+
+- "This page is for you if you're..." is now a selector where visitors tick what applies. Each tick shows what the broker will focus on and is passed into the form.
+- "How much do you need?" is now a featured deposit card plus cost cards, each tagged with when you pay it. It replaces the table.
+- Grants and schemes are now cards. Each shows who runs the scheme and a clear verdict on whether it works with Islamic finance: "Any funder" or "Check funder".
+- Related pages are now a light "Keep exploring" row of text links instead of a dark band of buttons.
+
+The rest of the page follows the same brand system: an AEO answer box, a 5-step path to the keys, the guide lead magnet, reviews, FAQs and the final form.
