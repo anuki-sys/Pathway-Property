@@ -13,3 +13,18 @@ Placeholders: anything in [square brackets] still needs real content (stats from
 podcast name, video links, verbatim Google reviews). Teal/sand boxes labelled "Photo:" mark where
 a photo goes and describe the shot. Team photos and logos are taken from the Home V2 design.
 The lead form is a stand-in for the CRM web form embed.
+
+## Islamic Home Finance category page (`islamic-home-finance.html`)
+
+An alternative design for the Islamic Home Finance category page, using Option A's brand system. Key changes from the current page:
+
+- Hero: keyword H1, one primary CTA, Google rating, WhatsApp link and a "Reviewed by" compliance line. The iStock comp is replaced by an on-audience photo brief.
+- A sticky jump nav for the long page.
+- The six stages are moved up so visitors self-select first, and the cards turn into compact rows on phones.
+- "What is Islamic home finance?" shows Ijarah, Diminishing Musharakah (animated ownership bar) and Murabaha as simple steps.
+- The comparison table turns into labelled cards on phones.
+- An interactive repayment estimator: the user enters their own assumed rate (Sira never publishes one), it flags a deposit under 20%, and the numbers are passed into the form. Disclaimer to be approved by compliance.
+- Why Sira is backed by proof stats.
+- The process has 4 steps with timings to match the homepage (no "Free consultation"), plus an after-settlement band.
+- Home-finance reviews slider, a "Learn before you decide" strip (guides and Money Smart Muslims), a split FAQ with a WhatsApp card, and a final form with the goal pre-filled.
+- BreadcrumbList and FAQPage schema.
