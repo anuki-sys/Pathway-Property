@@ -39,3 +39,11 @@ An alternative design for the First Home Buyers page, with four redesigned secti
 - Related pages are now a light "Keep exploring" row of text links instead of a dark band of buttons.
 
 The rest of the page follows the same brand system: an AEO answer box, a 5-step path to the keys, the guide lead magnet, reviews, FAQs and the final form.
+
+## Islamic Home Finance page, Option C (`islamic-home-finance-c.html`)
+
+The same page as `islamic-home-finance.html` with a different first fold:
+
+- A centred hero (rating, H1, lede, two CTAs) above a wide photo banner. A "Where are you at?" bar on the banner holds six quick links (First home, Upgrading, Investing, Refinancing, Using equity, Building).
+- The "What is Islamic home finance?" answer is an editorial strip straight under the hero: the question on the left and the answer on the right, with three fact chips and the trust line (funders compared, no upfront broker fee, reviewed by). There's no separate card or photo.
+- Everything below the jump nav is unchanged from Option B.
