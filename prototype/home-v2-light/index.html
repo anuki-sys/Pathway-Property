@@ -113,13 +113,21 @@ nav.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:1
 @media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.nums{gap:10px}.rev{padding:18px;min-height:176px}}
 
-/* who */
-.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.who .rev{min-height:180px;text-decoration:none}
-.who h3{font-size:clamp(24px,2.5vw,32px)}
-.who .ar{display:block;margin-top:8px;font-size:14px;color:var(--teal);font-weight:600}
-@media(max-width:900px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.who{grid-template-columns:minmax(0,1fr)}}
+/* who: a compact list, every line visible, a dark sweep on hover */
+.whos{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);align-items:start}
+.whos .head{position:sticky;top:130px;margin:0}
+.who{border-top:1px solid var(--line)}
+.who a{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line);text-decoration:none;isolation:isolate}
+.who a::before{content:"";position:absolute;inset:-1px 0;border-radius:18px;background:#123f3a url(assets/texture-dark.jpg) center/cover;transform:scaleX(0);transform-origin:left;transition:transform .55s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.who h3{font-size:clamp(22px,2.3vw,30px);transition:color .3s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.who p{grid-column:1;color:var(--mute);font-size:16px;transition:color .3s,transform .45s cubic-bezier(.2,.7,.2,1) .03s}
+.who .go{grid-column:2;grid-row:1/3;width:46px;height:46px;border-radius:50%;border:1px solid rgba(15,62,58,.2);display:grid;place-items:center;color:var(--ink);transition:transform .45s cubic-bezier(.2,.7,.2,1),background .3s,border-color .3s,color .3s}
+.who a:hover::before,.who a:focus-visible::before{transform:none}
+.who a:hover h3,.who a:focus-visible h3{color:var(--paper);transform:translateX(8px)}
+.who a:hover p,.who a:focus-visible p{color:#c6d4cf;transform:translateX(8px)}
+.who a:hover .go,.who a:focus-visible .go{background:var(--sand);border-color:var(--sand);color:var(--ink);transform:rotate(-45deg)}
+@media(max-width:900px){.whos{grid-template-columns:minmax(0,1fr)}.whos .head{position:static}}
+@media(max-width:520px){.who a{padding:16px 6px;gap:4px 12px}.who p{font-size:15px}.who .go{width:40px;height:40px}}
 
 /* services */
 .svc{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
@@ -306,7 +314,7 @@ footer .legal{max-width:1240px;margin:40px auto 0;padding-top:24px;border-top:1p
 .who .rev h3{transition:color .3s}
 .who .rev:hover h3{color:var(--teal)}
 .tilt{transition:transform .5s cubic-bezier(.2,.7,.2,1);will-change:transform}
-.who .ar .ar{display:inline-block;transition:transform .25s}.who .rev:hover .ar .ar{transform:translateX(5px)}
+
 .btn{position:relative;overflow:hidden;isolation:isolate}
 .btn::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .7s;z-index:-1;pointer-events:none}
 .btn:hover::after{left:130%}
@@ -434,7 +442,7 @@ nav.top.scrolled .in{box-shadow:0 14px 40px -18px rgba(15,62,58,.35)}
 
 <!-- WHO -->
 <section class="band" id="who">
- <div class="wrap">
+ <div class="wrap whos">
   <div class="head"><span class="eye">Who we help</span><h2>Your time is valuable. Ours is yours.</h2></div>
   <div class="who" id="whoGrid"></div>
  </div>
@@ -683,7 +691,7 @@ $('#whoGrid').innerHTML=[
  ['Commercial investors','Shops, industrial, medical. Bought on the lease, not the listing.','/services/commercial-property'],
  ['Home buyers','First home or next home in Melbourne. Someone in your corner at every auction.','/melbourne'],
  ['Expats and new residents',"Buying from overseas? We're your eyes on the ground.",'/who-we-help/new-residents-expats']
-].map(([h,p,u])=>`<a class="glass rev spot" href="${u}"><h3>${h}</h3><div class="hv"><p>${p}</p><span class="ar">Learn more <span class="ar">→</span></span></div></a>`).join('');
+].map(([h,p,u])=>`<a href="${u}"><h3>${h}</h3><p>${p}</p><span class="go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>`).join('');
 
 /* process */
 $('#steps').innerHTML=[
@@ -784,7 +792,7 @@ if(fine&&!reduce){
   if(!on){on=true;cx=mx;cy=my;root.classList.add('cursor-on')}
   const t=e.target.closest?e.target:document.body;
   const l=t.closest('[data-cur]'),a=t.closest('a,button,summary,select,label,.rev,.stat');
-  const light=!!t.closest('.dark,footer,.stage,.ann,.wall,.svc a,.vid');
+  const light=!!t.closest('.dark,footer,.stage,.ann,.wall,.svc a,.vid,.who a');
   cur.classList.toggle('link',!!(l||a));cur.classList.toggle('light',light);tip.classList.toggle('light',light);
   tip.classList.toggle('on',!!l);if(l)tip.textContent=l.dataset.cur;
  },{passive:true});
