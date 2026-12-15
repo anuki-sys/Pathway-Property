@@ -622,8 +622,8 @@ $('#whyList').innerHTML=[
 $('#teamGrid').innerHTML=[
  ['Arshad Zacky','Co-founder · Head of Client Success','A straight answer on what a property is really worth.','arshad'],
  ['Nirvan Jamshidpey','Co-founder · Head of Acquisitions','Former top-tier commercial property lawyer. $11,000,000,000+ of transactions.','nirvan'],
- ['Tanuj Singh','Buyer\'s Agent · <span class="tbc">Melbourne South</span>','Ex-sales agent. Knows how the other side negotiates.',''],
- ['Abhimaan Bhargava','Buyer\'s Agent · <span class="tbc">Melbourne East</span>','Inner city and the east, school zone by school zone.','']
+ ['Tanuj Singh','Buyer\'s Agent · <span class="tbc">Melbourne South</span>','Ex-sales agent. Knows how the other side negotiates.','tanuj'],
+ ['Abhimaan Bhargava','Buyer\'s Agent · <span class="tbc">Melbourne East</span>','Inner city and the east, school zone by school zone.','abhimaan']
 ].map(([n,r,l,img])=>`<div class="glass rev" tabindex="0"><div class="face">${img?`<img src="assets/${img}.jpg" alt="${n}" loading="lazy">`:n.split(' ').map(w=>w[0]).join('')}</div><div class="b"><h3>${n}</h3><span class="role">${r}</span><p class="hv">${l}</p></div></div>`).join('');
 
 /* locked off-market cards */
