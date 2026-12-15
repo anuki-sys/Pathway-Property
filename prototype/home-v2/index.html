@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathway Property home V2</title>
+<meta name="claude:search" content="A clickable prototype of a buyers agency homepage, built from a copy document for a web designer. Dark green liquid-glass panels sit on a slow wavy background with a yellow-orange accent, and the page scrolls from the hero through a numbers strip, services, a stacked-card process, a filterable carousel of client purchase trackers, reviews, team, FAQs and a final call to action. Also called a landing page mock-up or website sample.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#071d1b;--deep:#0F3E3A;--green:#206E65;--ink:#F4F0E6;--mute:#bfccc7;--acc:#F5A524;--acc2:#FFC85A;--glass:rgba(255,255,255,.06);--glass2:rgba(255,255,255,.1);--line:rgba(255,255,255,.14);--r:22px}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,5vw,52px)}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{position:relative;padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.eye{font:500 13px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--acc);margin-bottom:16px;display:block}
+.glass{background:linear-gradient(145deg,var(--glass2),var(--glass));border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 20px 50px -24px rgba(0,0,0,.6)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:#1d1404;font-weight:600;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:var(--acc2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--glass2)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.tbc{text-decoration:underline dotted var(--acc);text-decoration-thickness:2px;text-underline-offset:4px;cursor:help}
+.fine{font-size:13px;color:var(--mute)}
+.head{display:grid;gap:12px;margin-bottom:clamp(28px,4vw,48px);max-width:760px}
+
+/* waves */
+#waves{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+#waves g{animation:drift 60s linear infinite}
+#waves g.b{animation-duration:90s;animation-direction:reverse}
+@keyframes drift{to{transform:translateX(-1440px)}}
+
+/* sample tag */
+.sample{position:fixed;left:12px;bottom:12px;z-index:60;font-size:13px;padding:8px 12px;border-radius:999px;background:#1d1404;color:var(--acc2);border:1px solid var(--acc)}
+
+/* announcement + nav */
+.ann{background:var(--acc);color:#1d1404;text-align:center;font-size:14px;font-weight:500;padding:9px 16px}
+.ann a{font-weight:600}
+nav.top{position:sticky;top:0;z-index:50;padding:12px max(5vw,16px)}
+nav.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px 12px 10px 20px;border-radius:999px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 20px/1 Fraunces,serif;white-space:nowrap}
+.logo svg{flex:none}
+nav.top ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
+nav.top ul a{display:block;padding:10px 14px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--mute)}
+nav.top ul a:hover{color:var(--ink);background:var(--glass2)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer}
+@media(max-width:860px){
+ nav.top ul{display:none;position:absolute;left:max(5vw,16px);right:max(5vw,16px);top:76px;flex-direction:column;padding:12px;border-radius:var(--r);background:rgba(8,33,30,.92);border:1px solid var(--line);backdrop-filter:blur(14px)}
+ nav.top.open ul{display:flex}
+ .burger{display:grid;place-items:center}
+ nav.top .btn{display:none}
+}
+
+/* hero */
+.hero{min-height:calc(100svh - 120px);display:grid;align-items:center;padding-top:clamp(24px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center;width:100%}
+.hero h1{font-size:clamp(44px,7.4vw,92px);font-weight:600;margin:6px 0 18px}
+.hero h1 small{display:block;font:500 clamp(17px,1.8vw,21px)/1.4 "IBM Plex Sans",sans-serif;color:var(--mute);margin-top:20px;letter-spacing:0;max-width:34ch}
+.proof{display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;line-height:1.3;font-size:17px;padding:10px 16px;border-radius:999px;margin-bottom:28px}
+.proof b{font-family:Fraunces,serif;color:var(--acc2);font-size:20px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stars{margin-top:22px;color:var(--mute);font-size:15px}
+.stars span{color:var(--acc);letter-spacing:2px;margin-right:6px}
+.stage{position:relative;min-height:440px}
+.stage .sign{position:absolute;right:0;top:0;width:78%;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;transform:rotate(4deg);background:linear-gradient(160deg,#2a6f66,#123f3a 70%)}
+.stage .sign svg{width:100%;height:100%;display:block}
+.stage .card{position:absolute;left:0;bottom:0;width:82%;padding:22px;background:linear-gradient(145deg,rgba(28,82,75,.9),rgba(9,38,35,.92))}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{min-height:400px;max-width:460px}}
+
+/* tracker card (shared) */
+.tk{display:grid;gap:12px}
+.tk .top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.tk .st{font:500 13px/1 "IBM Plex Mono",monospace;background:var(--acc);color:#1d1404;padding:5px 9px;border-radius:999px}
+.tk .px{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:15px;color:var(--mute)}
+.tk .px b{font:600 26px/1 Fraunces,serif;color:var(--ink)}
+.tk .bar{height:8px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
+.tk .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--acc));border-radius:9px}
+.tk dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:0}
+.tk dt{font-size:13px;color:var(--mute)}
+.tk dd{margin:0;font:600 20px/1.2 Fraunces,serif}
+.tk dd.hi{color:var(--acc2)}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rev{position:relative;padding:26px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;transition:transform .3s,border-color .3s}
+.rev:hover,.rev:focus-within,.rev:focus{transform:translateY(-4px);border-color:rgba(245,165,36,.5)}
+.rev .hv{opacity:0;transform:translateY(10px);transition:opacity .35s,transform .35s;color:var(--mute);font-size:15px}
+.rev:hover .hv,.rev:focus .hv,.rev:focus-within .hv{opacity:1;transform:none}
+@media(hover:none){.rev .hv{opacity:1;transform:none}}
+.num{font:600 clamp(32px,4vw,48px)/1 Fraunces,serif;color:var(--acc2);font-variant-numeric:tabular-nums}
+.lbl{font-size:16px;margin-top:8px}
+@media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.nums{gap:10px}.rev{padding:18px;min-height:170px}}
+
+/* who */
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.who .rev{min-height:170px}
+.who h3{font-size:clamp(24px,2.6vw,32px)}
+.who .ar{font-size:14px;color:var(--acc);text-decoration:none;font-weight:600}
+@media(max-width:900px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.who{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.svc{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.svc a.rev{min-height:420px;text-decoration:none;overflow:hidden;padding:0;justify-content:flex-end}
+.svc .art{position:absolute;inset:0}
+.svc .art svg{width:100%;height:100%}
+.svc .txt{position:relative;padding:26px;display:grid;gap:10px;background:linear-gradient(transparent,rgba(5,24,22,.92) 40%)}
+.svc h3{font-size:clamp(26px,2.8vw,36px)}
+.svc .go{color:var(--acc);font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.links a{padding:10px 16px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:15px;background:var(--glass)}
+.links a:hover{border-color:var(--acc)}
+@media(max-width:900px){.svc{grid-template-columns:minmax(0,1fr)}.svc a.rev{min-height:300px}}
+
+/* process */
+.proc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+.proc .side{position:sticky;top:110px;display:grid;gap:20px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+ol.steps li{position:sticky;padding:30px;min-height:220px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;background:linear-gradient(145deg,#18514b,#0d3531);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 -12px 40px -16px rgba(0,0,0,.7)}
+ol.steps .n{font:600 clamp(48px,6vw,72px)/.9 Fraunces,serif;color:var(--acc)}
+ol.steps h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 10px}
+ol.steps p{color:var(--mute);font-size:17px}
+.funnel{display:grid;gap:8px;padding:22px}
+.funnel .row{display:grid;grid-template-columns:minmax(0,1fr) 48px 80px;align-items:center;gap:12px}
+.funnel .row i{display:block;height:34px;border-radius:8px;background:linear-gradient(90deg,var(--green),#2f8a7f)}
+.funnel .row:last-child i{background:var(--acc)}
+.funnel .row b{font:600 20px/1 Fraunces,serif;min-width:44px}
+.funnel .row span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.proc{grid-template-columns:minmax(0,1fr)}.proc .side{position:static}}
+@media(max-width:520px){ol.steps li{grid-template-columns:minmax(0,1fr);gap:8px;padding:22px;min-height:180px}}
+
+/* trackers */
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);margin-bottom:24px}
+.sum div{background:rgba(9,40,37,.85);padding:22px}
+.sum b{display:block;font:600 clamp(28px,3.4vw,42px)/1 Fraunces,serif;color:var(--acc2);margin-bottom:6px}
+.sum span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bar2{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--glass);cursor:pointer;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--acc);color:#1d1404;border-color:var(--acc);font-weight:600}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--glass);cursor:pointer;font-size:18px}
+.arrows button:hover{border-color:var(--acc)}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(272px,320px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--green) transparent}
+.track>article{scroll-snap-align:start;padding:22px}
+.track .ph{height:120px;border-radius:14px;margin:-6px -6px 4px;background:linear-gradient(160deg,#2b7a70,#0f3e3a);display:grid;place-items:center;font-size:13px;color:rgba(255,255,255,.55)}
+.tfoot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;margin-top:12px}
+
+/* photo wall */
+.wall{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.wall .row{display:flex;gap:16px;width:max-content;animation:slide 50s linear infinite}
+.wall:hover .row{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.pic{width:220px;aspect-ratio:3/4;border-radius:18px;position:relative;overflow:hidden;flex:none}
+.pic svg{width:100%;height:100%;display:block}
+.pic span{position:absolute;left:10px;bottom:10px;font-size:13px;color:rgba(255,255,255,.75)}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px}
+.quotes{display:grid;gap:16px}
+.q{padding:24px}
+.q .s{color:var(--acc);letter-spacing:2px;font-size:15px}
+.q p{font:400 clamp(19px,1.8vw,22px)/1.4 Fraunces,serif;margin:10px 0}
+.q cite{font-style:normal;color:var(--mute);font-size:15px}
+.vid{display:grid;gap:12px;grid-template-rows:1fr auto}
+.vid .main,.vid .th{position:relative;border-radius:var(--r);overflow:hidden;background:linear-gradient(160deg,#2a6f66,#0d3531);display:grid;place-items:center;min-height:260px;border:1px solid var(--line)}
+.vid .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vid .th{min-height:120px}
+.play{width:68px;height:68px;border-radius:50%;background:var(--acc);display:grid;place-items:center;border:0;cursor:pointer}
+.vid .th .play{width:44px;height:44px}
+.vid .cap{position:absolute;left:14px;bottom:12px;font-size:13px;color:rgba(255,255,255,.75)}
+@media(max-width:860px){.revs{grid-template-columns:minmax(0,1fr)}}
+
+/* why */
+.why{display:grid;gap:12px}
+.why .rev{min-height:0;flex-direction:row;align-items:center;justify-content:space-between;padding:24px 28px;gap:24px;flex-wrap:wrap}
+.why h3{font-size:clamp(24px,3vw,36px)}
+.why .hv{max-width:46ch;font-size:17px}
+.big{font-size:clamp(48px,9vw,120px)}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.team .rev{padding:0;overflow:hidden;min-height:0;justify-content:flex-start}
+.face{aspect-ratio:4/5;display:grid;place-items:center;background:linear-gradient(170deg,#2a6f66,#0d3531);font:600 64px/1 Fraunces,serif;color:rgba(244,240,230,.35)}
+.team .b{padding:18px;display:grid;gap:6px}
+.team h3{font-size:22px}
+.team .role{font-size:14px;color:var(--acc)}
+@media(max-width:900px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* off-market */
+.om{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(24px,4vw,48px);align-items:center}
+.om form{display:grid;gap:12px;margin-top:20px}
+.om label{font-size:14px;color:var(--mute);display:grid;gap:6px}
+.om input,.om select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--ink)}
+.om .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.locked{display:grid;gap:12px}
+.lk{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;padding:12px;border-radius:16px;background:rgba(0,0,0,.2);border:1px solid var(--line)}
+.lk .img{height:72px;border-radius:10px;background:linear-gradient(160deg,#3a8a7f,#14443f);filter:blur(2px)}
+.lk .t{display:grid;gap:6px}
+.lk .t i{display:block;height:10px;border-radius:5px;background:rgba(255,255,255,.18)}
+.lk .t i:first-child{width:70%}.lk .t i:last-child{width:45%}
+.lk b{font-size:13px;color:var(--acc2);font-weight:500}
+.ok{color:var(--acc2);font-size:15px}
+@media(max-width:860px){.om{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.om .two{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq details{padding:0 24px}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:16px;font:600 clamp(19px,2vw,23px)/1.3 Fraunces,serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-size:28px;line-height:1;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--mute);font-size:17px;max-width:68ch}
+
+/* final */
+.final{text-align:center;padding-block:clamp(80px,12vw,160px)}
+.final h2{font-size:clamp(44px,8vw,100px);max-width:14ch;margin:0 auto 20px}
+.final p{font-size:19px;color:var(--mute);margin-bottom:32px}
+
+/* footer */
+footer{background:rgba(3,16,15,.9);border-top:1px solid var(--line);padding:56px max(5vw,16px) 100px}
+footer .grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));gap:32px}
+footer h4{font:500 13px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;color:var(--acc);margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;color:var(--mute)}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+footer .ent{color:var(--mute);margin-top:16px;max-width:40ch}
+footer .legal{max-width:1240px;margin:40px auto 0;padding-top:24px;border-top:1px solid var(--line)}
+@media(max-width:900px){footer .grid{grid-template-columns:repeat(2,minmax(0,1fr))}footer .grid>div:first-child{grid-column:1/-1}}
+
+/* sticky mobile bar */
+.mbar{display:none}
+@media(max-width:860px){
+ .mbar{display:grid;grid-template-columns:1fr auto;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(6,27,25,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+ .sample{bottom:84px}
+}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- wavy background, fixed behind every section -->
+<svg id="waves" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2d2a"/><stop offset="1" stop-color="#05171a"/></linearGradient>
+  <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#206E65" stop-opacity=".55"/><stop offset="1" stop-color="#0F3E3A" stop-opacity="0"/></linearGradient>
+  <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8a7e" stop-opacity=".35"/><stop offset="1" stop-color="#0F3E3A" stop-opacity="0"/></linearGradient>
+ </defs>
+ <rect width="1440" height="900" fill="url(#sky)"/>
+ <g class="b"><path d="M0 300 Q360 200 720 300 T1440 300 T2160 300 T2880 300 V900 H0Z" fill="url(#w2)"/></g>
+ <g><path d="M0 520 Q360 420 720 520 T1440 520 T2160 520 T2880 520 V900 H0Z" fill="url(#w1)"/></g>
+ <g class="b"><path d="M0 680 Q360 600 720 680 T1440 680 T2160 680 T2880 680 V900 H0Z" fill="#0F3E3A" fill-opacity=".5"/></g>
+ <g><path d="M0 440 Q360 350 720 440 T1440 440 T2160 440 T2880 440" fill="none" stroke="#F5A524" stroke-opacity=".35" stroke-width="1.5"/></g>
+ <g class="b"><path d="M0 610 Q360 530 720 610 T1440 610 T2160 610 T2880 610" fill="none" stroke="#F4F0E6" stroke-opacity=".12" stroke-width="1"/></g>
+</svg>
+
+<div class="sample" title="Figures with a dotted underline are still to be confirmed">V2 sample · <span class="tbc">dotted</span> = to confirm</div>
+
+<div class="ann">This week: <span class="tbc">[#]</span> Melbourne off-market properties. <a href="#list">Get the list →</a></div>
+
+<nav class="top" id="nav">
+ <div class="in glass">
+  <a class="logo" href="#top" aria-label="Pathway Property home">
+   <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="none" stroke="#F4F0E6" stroke-width="1.5"/><path d="M8 24 C10 16 20 18 21 6" fill="none" stroke="#F5A524" stroke-width="3" stroke-linecap="round"/></svg>
+   Pathway Property
+  </a>
+  <ul id="menu">
+   <li><a href="#what">Invest</a></li>
+   <li><a href="#what">Buy a home</a></li>
+   <li><a href="#trackers">Results</a></li>
+   <li><a href="#team">About</a></li>
+  </ul>
+  <a class="btn" href="#book">Book a discovery call</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20" stroke="#F4F0E6" stroke-width="2"/></svg></button>
+ </div>
+</nav>
+
+<main id="top">
+
+<!-- 2. HERO -->
+<section class="band hero">
+ <div class="wrap">
+  <div>
+   <span class="eye">BUYERS AGENTS · AUSTRALIA-WIDE</span>
+   <h1>Buy right. Build for generations.<small>Buyers agents for Australian property investors and Melbourne home buyers.</small></h1>
+   <div class="proof glass"><b>$855,500</b> in equity created on 9 tracked client purchases</div>
+   <div class="ctas">
+    <a class="btn" href="#book">Book a discovery call</a>
+    <a class="btn ghost" href="#trackers">See the Growth Trackers ↓</a>
+   </div>
+   <p class="stars"><span>★★★★★</span>Rated <span class="tbc">[#]</span> on Google from <span class="tbc">[#]</span> reviews</p>
+  </div>
+  <div class="stage" aria-label="A recent client purchase">
+   <div class="sign">
+    <svg viewBox="0 0 400 500" aria-hidden="true">
+     <rect width="400" height="500" fill="#15524b"/>
+     <path d="M0 330 Q100 300 200 320 T400 310 V500 H0Z" fill="#0f3e3a"/>
+     <path d="M70 330 V215 L160 150 L250 215 V330Z" fill="#F4F0E6" fill-opacity=".92"/>
+     <path d="M60 222 L160 145 L260 222" fill="none" stroke="#0f3e3a" stroke-width="10" stroke-linejoin="round"/>
+     <rect x="140" y="260" width="40" height="70" fill="#206E65"/>
+     <rect x="88" y="235" width="36" height="30" fill="#9fc9c2"/><rect x="196" y="235" width="36" height="30" fill="#9fc9c2"/>
+     <rect x="282" y="210" width="8" height="140" fill="#d8d2c4"/>
+     <rect x="236" y="120" width="140" height="100" rx="6" fill="#F5A524"/>
+     <text x="306" y="150" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="13" font-weight="600" fill="#1d1404">ANOTHER HOME</text>
+     <text x="306" y="168" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="13" font-weight="600" fill="#1d1404">BOUGHT BY</text>
+     <text x="306" y="198" text-anchor="middle" font-family="Fraunces,serif" font-size="18" font-weight="700" fill="#1d1404">Pathway</text>
+     <text x="200" y="470" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="13" fill="#F4F0E6" fill-opacity=".6">Real client photo goes here</text>
+    </svg>
+   </div>
+   <article class="card glass tk" id="heroCard"></article>
+  </div>
+ </div>
+</section>
+
+<!-- 3. NUMBERS -->
+<section class="band" id="numbers">
+ <div class="wrap">
+  <span class="eye">THE NUMBERS</span>
+  <div class="nums">
+   <div class="glass rev" tabindex="0"><div><div class="num tbc" data-n="100000000" data-pre="$" data-suf="+">$100,000,000+</div><p class="lbl">in property secured for clients</p></div><p class="hv">Residential and commercial, across Australia.</p></div>
+   <div class="glass rev" tabindex="0"><div><div class="num" data-n="855500" data-pre="$">$855,500</div><p class="lbl">in equity created on 9 tracked purchases</p></div><p class="hv">Across VIC, QLD, WA and NT. See the Growth Trackers below.</p></div>
+   <div class="glass rev" tabindex="0"><div><div class="num" data-n="11.9" data-suf="%" data-d="1">11.9%</div><p class="lbl">average capital growth in about 13 months</p></div><p class="hv">Across 8 tracked purchases held for 9-17 months.</p></div>
+   <div class="glass rev" tabindex="0"><div><div class="num tbc" data-n="4000000" data-pre="Nearly $">Nearly $4,000,000</div><p class="lbl">saved for clients through negotiation</p></div><p class="hv">Priced on the evidence, not the asking guide.</p></div>
+   <div class="glass rev" tabindex="0"><div><div class="num tbc" data-n="200" data-suf="+">200+</div><p class="lbl">off-market properties seen every week</p></div><p class="hv">Through our agent network, before they're advertised.</p></div>
+   <div class="glass rev" tabindex="0"><div><div class="num tbc">[#]★</div><p class="lbl">on Google from <span class="tbc">[#]</span> reviews</p></div><p class="hv">Real reviews, in our clients' own words.</p></div>
+  </div>
+  <p class="fine" style="margin-top:18px">As of <span class="tbc">[month year]</span>. Past performance is not a guarantee of future results.</p>
+ </div>
+</section>
+
+<!-- 4. WHO -->
+<section class="band" id="who">
+ <div class="wrap">
+  <div class="head"><span class="eye">WHO WE HELP</span><h2>Your time is valuable. Ours is yours.</h2></div>
+  <div class="who" id="whoGrid"></div>
+ </div>
+</section>
+
+<!-- 5. WHAT WE DO -->
+<section class="band" id="what">
+ <div class="wrap">
+  <div class="head"><span class="eye">WHAT WE DO</span><h2>One team. Every kind of buy.</h2></div>
+  <div class="svc">
+   <a class="glass rev" href="#book">
+    <div class="art"><svg viewBox="0 0 500 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="500" height="420" fill="#174e48"/><path d="M0 250 Q125 220 250 240 T500 230 V420 H0Z" fill="#0f3e3a"/><g fill="#F4F0E6" fill-opacity=".85"><path d="M40 250 V170 L100 125 L160 170 V250Z"/><path d="M190 245 V150 L260 100 L330 150 V245Z"/><path d="M360 240 V180 L410 145 L460 180 V240Z"/></g><g fill="#206E65"><rect x="88" y="200" width="24" height="50"/><rect x="246" y="190" width="28" height="55"/><rect x="400" y="200" width="20" height="40"/></g><circle cx="420" cy="70" r="26" fill="#F5A524"/></svg></div>
+    <div class="txt"><h3>Residential investing, Australia-wide</h3><p class="hv">Houses, units and regional growth markets, bought where the numbers work.</p><span class="go">Explore →</span></div>
+   </a>
+   <a class="glass rev" href="#book">
+    <div class="art"><svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="420" fill="#123f3b"/><path d="M0 260 H400 V420 H0Z" fill="#0b302d"/><path d="M50 260 V140 L200 100 L350 140 V260Z" fill="#cfd8d3"/><path d="M50 140 L200 100 L350 140" fill="none" stroke="#F5A524" stroke-width="6"/><g fill="#7f9690"><rect x="80" y="170" width="70" height="90"/><rect x="165" y="170" width="70" height="90"/><rect x="250" y="170" width="70" height="90"/></g><g stroke="#cfd8d3" stroke-width="3"><path d="M80 190h70M80 210h70M80 230h70M165 190h70M165 210h70M165 230h70M250 190h70M250 210h70M250 230h70"/></g></svg></div>
+    <div class="txt"><h3>Commercial investing</h3><p class="hv">Industrial, retail and medical. Every asset passes four gates: asset, lease, market, value.</p><span class="go">Explore →</span></div>
+   </a>
+   <a class="glass rev" href="#book">
+    <div class="art"><svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="420" fill="#1a554e"/><rect x="110" y="80" width="180" height="300" rx="4" fill="#0f3e3a"/><rect x="128" y="98" width="144" height="282" fill="#206E65"/><circle cx="250" cy="240" r="8" fill="#F5A524"/><g transform="rotate(-25 200 330)"><circle cx="170" cy="330" r="22" fill="none" stroke="#F5A524" stroke-width="8"/><path d="M192 330 H260 M240 330 v16 M252 330 v12" stroke="#F5A524" stroke-width="8" stroke-linecap="round"/></g></svg></div>
+    <div class="txt"><h3>Home buying in Melbourne</h3><p class="hv">On and off market, from first inspection to settlement day.</p><span class="go">Explore →</span></div>
+   </a>
+  </div>
+  <div class="links"><a href="#book">SMSF property →</a><a href="#book">Rooming houses →</a><a href="#book">Development sites →</a><a href="#book">Selling? Vendor advocacy →</a></div>
+ </div>
+</section>
+
+<!-- 6. PROCESS -->
+<section class="band" id="process">
+ <div class="wrap proc">
+  <div class="side">
+   <span class="eye">THE PROCESS</span>
+   <h2>Five steps. One clear plan.</h2>
+   <div class="glass funnel" aria-label="On one client brief: 320 screened, 28 checked, 3 offered, 1 bought">
+    <p class="fine" style="margin-bottom:6px">On one client brief</p>
+    <div class="row"><i style="width:70%"></i><b>320</b><span>screened</span></div>
+    <div class="row"><i style="width:34%"></i><b>28</b><span>checked</span></div>
+    <div class="row"><i style="width:12%"></i><b>3</b><span>offered</span></div>
+    <div class="row"><i style="width:5%"></i><b>1</b><span>bought</span></div>
+   </div>
+   <div><a class="btn" href="#book">Book a discovery call</a></div>
+  </div>
+  <ol class="steps" id="steps"></ol>
+ </div>
+</section>
+
+<!-- 7. GROWTH TRACKERS -->
+<section class="band" id="trackers">
+ <div class="wrap">
+  <div class="head"><span class="eye">PROOF, NOT PROMISES</span><h2>Real purchases. Real growth.</h2></div>
+  <div class="sum" id="sum"></div>
+  <div class="bar2">
+   <div class="chips" id="chips" role="group" aria-label="Filter by state"></div>
+   <div class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="Growth Tracker cards"></div>
+  <div class="tfoot">
+   <p class="fine">Client purchases on file, valuations as of <span class="tbc">[month year]</span>. Past performance is not a guarantee of future results. General information only, not financial advice.</p>
+   <a class="btn ghost" href="#trackers">See all results →</a>
+  </div>
+ </div>
+</section>
+
+<!-- 8. ANOTHER HOME BOUGHT -->
+<section class="band" id="bought">
+ <div class="wrap">
+  <div class="head"><h2>Another home bought by Pathway.</h2><p style="color:var(--mute);font-size:18px"><span class="tbc">[#]</span> properties bought for clients in 2026. Here are a few.</p></div>
+ </div>
+ <div class="wall"><div class="row" id="wall"></div></div>
+</section>
+
+<!-- 9. REVIEWS -->
+<section class="band" id="reviews">
+ <div class="wrap">
+  <div class="head"><h2>In their words.</h2></div>
+  <div class="revs">
+   <div class="quotes">
+    <blockquote class="glass q"><div class="s">★★★★★</div><p>"As a time-poor lawyer, would highly recommend using their services if you are looking to invest in property."</p><cite>Sarah · Google review</cite></blockquote>
+    <blockquote class="glass q"><div class="s">★★★★★</div><p>"Has made the process of purchasing our first house feel exciting and not daunting."</p><cite>Bree · Google review</cite></blockquote>
+    <blockquote class="glass q"><div class="s">★★★★★</div><p>"Massive land size and 40k below market value."</p><cite>Emil · Google review</cite></blockquote>
+   </div>
+   <div class="vid">
+    <div class="main"><button class="play" aria-label="Play featured client video"><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 2 L20 12 L2 22Z" fill="#1d1404"/></svg></button><span class="cap">Featured client video <span class="tbc">[#]</span> · plays muted on loop</span></div>
+    <div class="thumbs">
+     <div class="th"><button class="play" aria-label="Play client video 2"><svg width="14" height="16" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 2 L20 12 L2 22Z" fill="#1d1404"/></svg></button></div>
+     <div class="th"><button class="play" aria-label="Play client video 3"><svg width="14" height="16" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 2 L20 12 L2 22Z" fill="#1d1404"/></svg></button></div>
+    </div>
+   </div>
+  </div>
+  <div class="links"><a href="#reviews">Read all reviews on Google →</a></div>
+ </div>
+</section>
+
+<!-- 10. WHY -->
+<section class="band" id="why">
+ <div class="wrap">
+  <div class="head" style="max-width:none"><span class="eye">WHY PATHWAY</span><h2 class="big">Here for the long run.</h2></div>
+  <div class="why" id="whyList"></div>
+  <div style="margin-top:28px"><a class="btn" href="#book">Book a discovery call</a></div>
+ </div>
+</section>
+
+<!-- 11. TEAM -->
+<section class="band" id="team">
+ <div class="wrap">
+  <div class="head"><h2>The people buying for you.</h2></div>
+  <div class="team" id="teamGrid"></div>
+  <div class="links"><a href="#team">Meet the team →</a></div>
+ </div>
+</section>
+
+<!-- 12. OFF-MARKET LIST -->
+<section class="band" id="list">
+ <div class="wrap glass om">
+  <div>
+   <h2><span class="tbc">100+</span> Melbourne off-market properties. Every week.</h2>
+   <p style="color:var(--mute);font-size:18px;margin-top:14px">The homes that sell before they're advertised, in your inbox.</p>
+   <form id="omForm">
+    <div class="two">
+     <label for="omName">First name<input id="omName" name="name" autocomplete="given-name" required></label>
+     <label for="omEmail">Email<input id="omEmail" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <label for="omGoal">I'm buying to<select id="omGoal" name="goal"><option>Invest</option><option>Live in</option></select></label>
+    <button class="btn" type="submit">Send me the list</button>
+    <p class="fine">No street numbers published. Unsubscribe any time.</p>
+    <p class="ok" id="omOk" hidden>Sample only: on the live site this sends to GHL with the tag lm-offmarket.</p>
+   </form>
+  </div>
+  <div class="locked" aria-hidden="true" id="locked"></div>
+ </div>
+</section>
+
+<!-- 13. FAQ -->
+<section class="band" id="faq">
+ <div class="wrap">
+  <div class="head"><h2>Questions people ask first.</h2></div>
+  <div class="faq">
+   <details class="glass" open><summary>What does a buyers agent do?</summary><p>A buyers agent works only for the buyer. We set your strategy, search on and off market, check every property, negotiate the price and manage the purchase to settlement.</p></details>
+   <details class="glass"><summary>Do you only buy in Melbourne?</summary><p>No. We buy investment and commercial property across Australia, wherever the numbers suit your strategy. Our home buying service covers Greater Melbourne.</p></details>
+   <details class="glass"><summary>What happens on a discovery call?</summary><p>A <span class="tbc">[#]</span>-minute chat about where you're at. If we're a fit, we send a short questionnaire and build your Game Plan: strategy, budget and next step.</p></details>
+   <details class="glass"><summary>How long does it take to buy?</summary><p>On average our clients buy within <span class="tbc">4</span> weeks of agreeing their brief (as of <span class="tbc">[month year]</span>). It depends on your strategy, budget and finance.</p></details>
+   <details class="glass"><summary>Do you give financial or tax advice?</summary><p>No. We're licensed buyers agents. We work alongside your broker, accountant and adviser so the property fits your lending, tax and structure.</p></details>
+  </div>
+  <div class="links"><a href="#faq">More questions →</a></div>
+ </div>
+</section>
+
+<!-- 14. FINAL CTA -->
+<section class="band final" id="book">
+ <h2>Your pathway starts with one call.</h2>
+ <p>A short call. A clear Game Plan. Even if the plan is to wait.</p>
+ <a class="btn" href="#book" style="min-height:56px;padding:0 32px;font-size:17px">Book a discovery call</a>
+</section>
+
+</main>
+
+<!-- 15. FOOTER -->
+<footer>
+ <div class="grid">
+  <div>
+   <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="none" stroke="#F4F0E6" stroke-width="1.5"/><path d="M8 24 C10 16 20 18 21 6" fill="none" stroke="#F5A524" stroke-width="3" stroke-linecap="round"/></svg>Pathway Property</a>
+   <p class="ent">Pathway Property is a Melbourne-based buyers agency that helps property investors buy across Australia and home buyers buy in Melbourne.</p>
+  </div>
+  <div><h4>INVEST</h4><ul><li><a href="#what">Residential</a></li><li><a href="#what">Commercial</a></li><li><a href="#what">SMSF</a></li><li><a href="#what">Rooming houses</a></li><li><a href="#what">Development sites</a></li></ul></div>
+  <div><h4>BUY A HOME</h4><ul><li><a href="#what">Melbourne home buying</a></li><li><a href="#what">First home buyers</a></li><li><a href="#list">Off-market list</a></li></ul></div>
+  <div><h4>COMPANY</h4><ul><li><a href="#team">About</a></li><li><a href="#trackers">Results</a></li><li><a href="#top">Partners</a></li><li><a href="#book">Contact</a></li></ul></div>
+  <div><h4>RESOURCES</h4><ul><li><a href="#list">Off-market list</a></li><li><a href="#top">Strategy Finder</a></li><li><a href="#top">Podcast</a></li><li><a href="#top">Insights</a></li></ul></div>
+ </div>
+ <div class="legal fine">Contact details, legal, general information, Acknowledgement of Country and social links: <span class="tbc">as in V1</span>. General information only, not financial advice.</div>
+</footer>
+
+<div class="mbar"><a class="btn" href="#book">Book a discovery call</a><a class="btn ghost" href="#book">Call us</a></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const money=n=>'$'+Math.round(n).toLocaleString('en-AU');
+
+/* nav */
+const nav=$('#nav'),burger=$('#burger');
+burger.addEventListener('click',()=>{const o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');burger.setAttribute('aria-expanded','false')}));
+
+/* growth trackers (from the Notion table) */
+const T=[
+ {s:'WA',m:30,l:'600',p:570000,v:875000,g:53.5,e:305000,y:5.7,c:null,tbcG:true},
+ {s:'QLD',m:17,l:'640',p:510000,v:645000,g:26.5,e:135000,y:5.9,c:176},
+ {s:'VIC',m:15,l:'829',p:467000,v:535000,g:14.6,e:68000,y:5.3,c:97},
+ {s:'VIC',m:17,l:'474',p:550000,v:630000,g:14.5,e:80000,y:4.9,c:97},
+ {s:'NT',m:11,l:'421',p:765000,v:845000,g:10.5,e:80000,y:5.4,c:70},
+ {s:'QLD',m:14,l:'630',p:596000,v:640000,g:7.4,e:44000,y:5.7,c:49},
+ {s:'QLD',m:9,l:'640',p:680000,v:730000,g:7.4,e:50000,y:4.8,c:49},
+ {s:'WA',m:9,l:'450',p:750000,v:805000,g:7.3,e:55000,y:5.9,c:49},
+ {s:'VIC',m:12,l:'2,600',p:571500,v:610000,g:6.7,e:38500,y:4.5,c:45}
+];
+const card=t=>`
+ <div class="top"><span class="st">${t.s}</span><span>${t.m} months · ${t.l} sqm</span></div>
+ <div class="px">${money(t.p)} → <b>${money(t.v)}</b></div>
+ <div class="bar"><i style="width:${Math.min(100,t.g/55*100)}%"></i></div>
+ <dl>
+  <div><dt>Capital growth</dt><dd class="hi${t.tbcG?' tbc':''}">${t.g}%</dd></div>
+  <div><dt>Equity</dt><dd>${money(t.e)}</dd></div>
+  <div><dt>Rental yield</dt><dd>${t.y}%</dd></div>
+  <div><dt>Cash return</dt><dd>${t.c==null?'<span class="tbc">[#]</span>':t.c+'%'}</dd></div>
+ </dl>`;
+
+/* hero card: top tracker */
+$('#heroCard').innerHTML='<p class="fine" style="margin-bottom:-2px">Growth Tracker</p>'+card(T[1]);
+
+/* summary row, calculated from the collection (averages exclude the 30-month WA buy, as in the notes) */
+const held=T.filter(t=>t.m<=17),avg=k=>held.reduce((a,t)=>a+t[k],0)/held.length;
+const eq=T.reduce((a,t)=>a+t.e,0);
+$('#sum').innerHTML=[
+ [money(eq),'equity created'],
+ [avg('g').toFixed(1)+'%','average capital growth'],
+ [avg('y').toFixed(1)+'%','average rental yield'],
+ [T.length,'purchases across VIC, QLD, WA and NT']
+].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+/* filters + carousel */
+const track=$('#track'),chips=$('#chips');
+let f='All';
+const draw=()=>{
+ const list=T.filter(t=>f==='All'||t.s===f).sort((a,b)=>b.g-a.g);
+ track.innerHTML=list.map(t=>`<article class="glass tk"><div class="ph">Property photo</div><p class="fine" style="margin-bottom:-4px">Growth Tracker</p>${card(t)}</article>`).join('');
+ track.scrollTo({left:0});
+ chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
+};
+chips.innerHTML=['All','VIC','QLD','WA','NT'].map(s=>`<button data-f="${s}" aria-pressed="false">${s}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;draw()}});
+const step=d=>{const c=track.querySelector('article');track.scrollBy({left:d*((c?c.offsetWidth:300)+16),behavior:'smooth'})};
+$('#prev').addEventListener('click',()=>step(-1));
+$('#next').addEventListener('click',()=>step(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+draw();
+
+/* who */
+$('#whoGrid').innerHTML=[
+ ['Investors','Your first property or your fifth, bought to a plan.'],
+ ['Professionals','Doctors, lawyers, corporate. We run the search around your schedule.'],
+ ['Business owners','Buying in a company or trust? We line up with your accountant.'],
+ ['Commercial investors','Shops, industrial, medical. Bought on the lease, not the listing.'],
+ ['Home buyers','First home or next home in Melbourne. Someone in your corner at every auction.'],
+ ['Expats and new residents',"Buying from overseas? We're your eyes on the ground."]
+].map(([h,p])=>`<a class="glass rev" href="#book" style="text-decoration:none"><h3>${h}</h3><div class="hv"><p>${p}</p><span class="ar">Learn more →</span></div></a>`).join('');
+
+/* process */
+$('#steps').innerHTML=[
+ ['Discovery call',"A short call to see where you're at."],
+ ['Your Game Plan','Your goals, income and equity, turned into one strategy.'],
+ ['Search and check','On and off market. Every property checked top to bottom.'],
+ ['Negotiate and secure','Priced on the evidence, not the asking guide.'],
+ ['Stay on track','Property manager, check-ins and your next move, planned.']
+].map(([h,p],i)=>`<li style="top:${100+i*18}px"><span class="n">0${i+1}</span><div><h3>${h}</h3><p>${p}</p></div></li>`).join('');
+
+/* photo wall (placeholders for the consented client photos) */
+const tones=['#2a6f66','#1d5a53','#317d72','#245f58','#3a8679','#1a4f49'];
+const pic=(i,off)=>`<div class="pic" style="background:${tones[i%6]}"><svg viewBox="0 0 220 293" aria-hidden="true"><path d="M0 200 Q55 185 110 195 T220 190 V293 H0Z" fill="#0f3e3a"/><circle cx="80" cy="120" r="22" fill="#F4F0E6" fill-opacity=".35"/><path d="M50 200 Q80 140 110 200Z" fill="#F4F0E6" fill-opacity=".35"/><circle cx="140" cy="124" r="20" fill="#F4F0E6" fill-opacity=".3"/><path d="M112 200 Q140 146 168 200Z" fill="#F4F0E6" fill-opacity=".3"/><rect x="88" y="150" width="76" height="46" rx="4" fill="#F5A524"/><text x="126" y="170" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" font-weight="600" fill="#1d1404">${off?'PURCHASED':'ANOTHER HOME'}</text><text x="126" y="184" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" font-weight="600" fill="#1d1404">${off?'OFF-MARKET':'BOUGHT BY'}</text></svg><span>Client photo ${i+1}</span></div>`;
+const pics=Array.from({length:8},(_,i)=>pic(i,i%3===1)).join('');
+$('#wall').innerHTML=pics+pics;
+
+/* why */
+$('#whyList').innerHTML=[
+ ['Straight answers',"We'll tell you which strategy fits, and when not to buy."],
+ ['Founder-led','Every client gets a group chat with both founders.'],
+ ['One team, not six advisors','We brief and chase your broker, accountant, lawyer and inspectors.'],
+ ['Off-market access','<span class="tbc">200+</span> off-market and pre-market properties seen every week.'],
+ ['After settlement','Property manager, insurance and your next move, planned.']
+].map(([h,p])=>`<div class="glass rev" tabindex="0"><h3>${h}</h3><p class="hv">${p}</p></div>`).join('');
+
+/* team */
+$('#teamGrid').innerHTML=[
+ ['Arshad Zacky','Co-founder · Head of Client Success','A straight answer on what a property is really worth.'],
+ ['Nirvan Jamshidpey','Co-founder · Head of Acquisitions','Former top-tier commercial property lawyer. $11,000,000,000+ of transactions.'],
+ ['Tanuj Singh','Buyer\'s Agent · <span class="tbc">Melbourne South</span>','Ex-sales agent. Knows how the other side negotiates.'],
+ ['Abhimaan Bhargava','Buyer\'s Agent · <span class="tbc">Melbourne East</span>','Inner city and the east, school zone by school zone.']
+].map(([n,r,l])=>`<div class="glass rev" tabindex="0"><div class="face">${n.split(' ').map(w=>w[0]).join('')}</div><div class="b"><h3>${n}</h3><span class="role">${r}</span><p class="hv">${l}</p></div></div>`).join('');
+
+/* locked off-market cards */
+$('#locked').innerHTML=['Off-market · inner east','Pre-market · bayside','Off-market · north'].map(t=>`<div class="lk"><div class="img"></div><div class="t"><b>${t}</b><i></i><i></i></div></div>`).join('');
+
+/* form (sample) */
+$('#omForm').addEventListener('submit',e=>{e.preventDefault();$('#omOk').hidden=false});
+
+/* count-up on scroll */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt=(el,n)=>{const d=+(el.dataset.d||0);el.textContent=(el.dataset.pre||'')+n.toLocaleString('en-AU',{minimumFractionDigits:d,maximumFractionDigits:d})+(el.dataset.suf||'')};
+if(!reduce&&'IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(en=>{
+  if(!en.isIntersecting)return;io.unobserve(en.target);
+  const el=en.target,to=+el.dataset.n,t0=performance.now();
+  const tick=now=>{const k=Math.min(1,(now-t0)/1400),e=1-(1-k)**3;fmt(el,el.dataset.d?Math.round(to*e*10)/10:Math.round(to*e));if(k<1)requestAnimationFrame(tick)};
+  requestAnimationFrame(tick);
+ }),{threshold:.6});
+ document.querySelectorAll('.num[data-n]').forEach(el=>io.observe(el));
+}
+}
+</script>
+</body>
+</html>
