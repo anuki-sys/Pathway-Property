@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pathway Property home V2 light</title>
-<meta name="claude:search" content="A clickable light-theme prototype of a buyers agency homepage, built from a copy document and a sitemap. Cream pages with a pale green liquid-marble texture, frosted white glass panels, deep green serif headlines and real team and client photos, with darker green marble bands for the results and the final call to action. Includes a numbers strip, services, stacked process cards, a filterable carousel of client purchase trackers, reviews, team, FAQs and a footer mapped to the sitemap. Also called a landing page mock-up or website sample.">
+<meta name="claude:search" content="A clickable light-theme prototype of a buyers agency homepage, built from a copy document and a sitemap. Plain cream pages with white glass panels, deep green serif headlines and real team and client photos, with darker green marble bands for the results and the final call to action. Includes a numbers strip, services, stacked process cards, a filterable carousel of client purchase trackers, reviews, team, FAQs and a footer mapped to the sitemap. Also called a landing page mock-up or website sample.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,11 +19,10 @@ h2{font-size:clamp(34px,5vw,56px)}
 p{margin:0}
 a{color:inherit}
 img{max-width:100%;display:block}
-.bg{position:fixed;inset:0;z-index:-1;background:url(assets/texture-light.jpg) center/cover no-repeat}
 .wrap{max-width:1240px;margin:0 auto}
 .band{position:relative;padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
 .eye{display:block;font:600 14px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
-.glass{background:linear-gradient(150deg,rgba(255,255,255,.78),rgba(255,255,255,.42));border:1px solid rgba(255,255,255,.9);border-radius:var(--r);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 24px 60px -30px rgba(15,62,58,.35)}
+.glass{background:linear-gradient(150deg,#fff,rgba(255,255,255,.72));border:1px solid rgba(15,62,58,.08);border-radius:var(--r);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 24px 60px -30px rgba(15,62,58,.35)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s}
 .btn:hover{background:var(--teal);transform:translateY(-2px)}
 .btn.ghost{background:rgba(255,255,255,.6);color:var(--ink);border:1px solid var(--line)}
@@ -109,7 +108,7 @@ nav.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:1
 .rev .hv{opacity:0;transform:translateY(10px);transition:opacity .35s,transform .35s;color:var(--mute);font-size:15px}
 .rev:hover .hv,.rev:focus .hv,.rev:focus-within .hv{opacity:1;transform:none}
 @media(hover:none){.rev .hv{opacity:1;transform:none}}
-.num{font:700 clamp(32px,4vw,50px)/1 Fraunces,serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.num{font:700 clamp(28px,3.2vw,44px)/1.05 Fraunces,serif;color:var(--ink);font-variant-numeric:tabular-nums}
 .lbl{font-size:16px;margin-top:10px;color:var(--body)}
 @media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.nums{gap:10px}.rev{padding:18px;min-height:176px}}
@@ -142,8 +141,8 @@ nav.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:1
 .proc{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:start}
 .proc .side{position:sticky;top:120px;display:grid;gap:22px}
 ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:24px}
-ol.steps li{position:sticky;padding:32px;min-height:230px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:start;background:linear-gradient(150deg,#fffdf9,#f1ece3);border:1px solid rgba(255,255,255,.9);border-radius:var(--r);box-shadow:0 -10px 40px -20px rgba(15,62,58,.35),0 1px 0 #fff inset}
-ol.steps li:nth-child(even){background:linear-gradient(150deg,#e4eee9,#d5e5dd)}
+ol.steps li{position:sticky;padding:32px;min-height:230px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:start;background:linear-gradient(150deg,#fffdf9,#f1ece3);border:1px solid rgba(15,62,58,.08);border-radius:var(--r);box-shadow:0 -10px 40px -20px rgba(15,62,58,.35),0 1px 0 #fff inset}
+ol.steps li:nth-child(even){background:linear-gradient(150deg,#fff,#f7f3ec)}
 ol.steps .n{font:700 clamp(48px,6vw,76px)/.9 Fraunces,serif;color:var(--teal)}
 ol.steps h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 10px}
 ol.steps p{font-size:17px}
@@ -170,7 +169,7 @@ ol.steps p{font-size:17px}
 .arrows{display:flex;gap:8px}.arrows button{width:44px;font-size:18px}
 .track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(272px,310px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--sand) transparent}
 .track>article{scroll-snap-align:start;padding:20px;background:var(--paper);border-radius:var(--r)}
-.track .ph{height:116px;border-radius:14px;margin-bottom:4px;background:#dfe9e4 url(assets/texture-light.jpg) center/cover;display:grid;place-items:center;font-size:13px;color:var(--mute)}
+.track .ph{height:116px;border-radius:14px;margin-bottom:4px;background:var(--cream);display:grid;place-items:center;font-size:13px;color:var(--mute)}
 .tfoot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;margin-top:14px}
 
 /* client wall */
@@ -271,7 +270,6 @@ footer .legal{max-width:1240px;margin:40px auto 0;padding-top:24px;border-top:1p
 </style>
 </head>
 <body>
-<div class="bg" aria-hidden="true"></div>
 <div class="sample" title="Figures with a dotted underline are still to be confirmed">Light sample · <span class="tbc">dotted</span> = to confirm</div>
 <div class="toast" id="toast" role="status"></div>
 
